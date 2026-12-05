@@ -1,0 +1,223 @@
+{
+ "title": "Emkay espazioan",
+ "names": [
+  "emkay espazioan",
+  "espazioko abentura",
+  "espazioa",
+  "espazio-ontzia"
+ ],
+ "about": "Bakarrik esnatzen zara espazio-ontzi batean, eta haren ordenagailuak ez zaitu joaten utzi nahi. Aurkitu Emkay, aurkitu irteera bat.",
+ "intro": [
+  "Zure lo-kapsularen estalkia txistu batekin irekitzen da. Ontzia isilik dago, isilegi. Non dago gainerako tripulazioa?",
+  "Lanpara gorri bat pizten da horman. «Egun on», dio ahots leun batek. «AURA naiz, ontziko ordenagailua. Ez zenuen oraindik esnatu behar.»"
+ ],
+ "win": [
+  "Ihes-kapsula ontzitik urruntzen da. Zure atzean, AURAren lanpara gorria gero eta txikiagoa egiten da, beste izar bat besterik ez den arte.",
+  "Emkayk poz-pozik begiratzen dizu, begiak distiratsu. «Hurrengo geltokia: etxea!» Lortu duzu!"
+ ],
+ "room.cryo.name": "krio-gela",
+ "room.cryo.names": [
+  "krio-gela",
+  "krio-gelara",
+  "lo-gela",
+  "krio"
+ ],
+ "room.cryo.description": "Krio-gela. Lo-kapsula ilarak hormaren ondoan, izoztuta eta hutsik. Argi urdin hotz bat dator zorutik.",
+ "room.corridor.name": "korridorea",
+ "room.corridor.names": [
+  "korridorea",
+  "korridorera",
+  "pasabidea"
+ ],
+ "room.corridor.description": "Ontziaren erdiko korridore luze bat. Argiak itzalita daude, eta zerbaitek burrunba egiten du panelen atzean.",
+ "room.galley.name": "sukaldea",
+ "room.galley.names": [
+  "sukaldea",
+  "sukaldera"
+ ],
+ "room.galley.description": "Ontziko sukaldea. Espazioko janari-erretilu bat flotatzen pasatzen da: norbait presaka joan zen.",
+ "room.workshop.name": "tailerra",
+ "room.workshop.names": [
+  "tailerra",
+  "tailerrera"
+ ],
+ "room.workshop.description": "Tailerra, erremintaz, kablez eta erdi egindako tramankuluz betea.",
+ "room.bridge.name": "zubia",
+ "room.bridge.names": [
+  "zubia",
+  "zubira",
+  "gora"
+ ],
+ "room.bridge.description": "Zubia. Leiho erraldoitik, planeta urdin bat poliki biratzen da izarren artean.",
+ "room.podbay.name": "kapsula-gela",
+ "room.podbay.names": [
+  "kapsula-gela",
+  "kapsula-gelara",
+  "jaurtiketa-gela"
+ ],
+ "room.podbay.description": "Kapsula-gela. Ihes-kapsula bakar bat zain dago bere errailetan, eskotila itxita.",
+ "room.pod.name": "ihes-kapsula",
+ "room.pod.names": [
+  "ihes-kapsula",
+  "kapsula",
+  "kapsulara",
+  "kapsulan"
+ ],
+ "room.pod.description": "Ihes-kapsula.",
+ "item.torch.name": "linterna",
+ "item.torch.names": [
+  "linterna",
+  "lanpara"
+ ],
+ "item.torch.description": "Espazioko linterna sendo bat. Argi-izpia indartsua eta zuria da.",
+ "item.torch.here": "Linterna bat dago kapsula huts baten gainean.",
+ "item.pods.name": "lo-kapsulak",
+ "item.pods.names": [
+  "lo-kapsulak",
+  "kapsulak",
+  "lo-kapsula"
+ ],
+ "item.pods.description": "Beste kapsula guztiak hutsik daude. Estalkiak irekita daude, eta izotza zaharra da.",
+ "item.fridge.name": "hozkailua",
+ "item.fridge.names": [
+  "hozkailua",
+  "hozkailuan"
+ ],
+ "item.fridge.description": "Altzairuzko hozkailu handi bat, suziri itxurako iman batekin.",
+ "item.fridge.here": "Hozkailu handi batek burrunba egiten du txokoan.",
+ "item.battery.name": "bateria",
+ "item.battery.names": [
+  "bateria",
+  "pila"
+ ],
+ "item.battery.description": "Bateria txiki eta astun bat, energiaz betea.",
+ "item.battery.here": "Bateria bat dago apalean.",
+ "item.emkay.name": "Emkay",
+ "item.emkay.names": [
+  "emkay",
+  "emkayri",
+  "robota",
+  "robot txikia"
+ ],
+ "item.emkay.description": "Emkay da, ontziko robot laguntzaile txikia, begi biribilekin eta irribarre batekin. Bateria-estalkia irekita dago, eta hutsik.",
+ "item.emkay.here": "Robot txiki bat eserita dago lan-mahaian, begiak itzalita.",
+ "item.vent.name": "sareta",
+ "item.vent.names": [
+  "sareta",
+  "saretan",
+  "aireztapena"
+ ],
+ "item.vent.description": "Aireztapen-sareta estu bat. Txikiegia zuretzat, baina zerbait txiki batek pasa liteke.",
+ "item.vent.here": "Hormaren goialdean aireztapen-sareta txiki bat dago.",
+ "item.logbook.name": "bitakora",
+ "item.logbook.names": [
+  "bitakora",
+  "kapitainaren bitakora",
+  "egunkaria"
+ ],
+ "item.logbook.description": "Kapitainaren bitakora.",
+ "item.logbook.here": "Kapitainaren bitakora irekita dago kontsolan.",
+ "item.keycard.name": "txartela",
+ "item.keycard.names": [
+  "txartela",
+  "kapitainaren txartela"
+ ],
+ "item.keycard.description": "Kapitainaren urrezko txartela. KAPSULA dio.",
+ "item.keycard.here": "Urrezko txartel bat dago kontsolan.",
+ "item.core.name": "AURA",
+ "item.core.names": [
+  "aura",
+  "ordenagailua",
+  "nukleoa"
+ ],
+ "item.core.description": "AURAren nukleoa: beira beltzezko zutabe bat, zure mugimendu guztiak zaintzen dituen lanpara gorri batekin.",
+ "item.core.here": "Zubiaren erdian AURAren nukleoak distira egiten du, beira beltzezko zutabe bat.",
+ "exit.cryo.corridor.names": [
+  "atea",
+  "kanpora"
+ ],
+ "exit.cryo.corridor.here": "Ate batek korridorera darama.",
+ "exit.corridor.cryo.names": [
+  "atzera",
+  "krio-gelako atea"
+ ],
+ "exit.corridor.cryo.here": "Krio-gelara itzultzeko atea.",
+ "exit.corridor.galley.names": [
+  "sukaldeko atea"
+ ],
+ "exit.corridor.galley.here": "Irekidura batek sukaldera ematen du.",
+ "exit.corridor.workshop.names": [
+  "tailerreko atea"
+ ],
+ "exit.corridor.workshop.here": "Giltza ingeles bat marraztuta duen ate batek tailerrera darama.",
+ "exit.corridor.bridge.names": [
+  "gora",
+  "eskailera"
+ ],
+ "exit.corridor.bridge.here": "Eskailera batek zubira igotzen da.",
+ "exit.corridor.podbay.names": [
+  "ate handia",
+  "kapsulen atea"
+ ],
+ "exit.corridor.podbay.here": "Korridorearen amaieran kapsula-gelako ate handia dago.",
+ "exit.galley.corridor.names": [
+  "atzera",
+  "kanpora",
+  "atea"
+ ],
+ "exit.galley.corridor.here": "Ateak korridorera itzultzen da.",
+ "exit.workshop.corridor.names": [
+  "atzera",
+  "kanpora",
+  "atea"
+ ],
+ "exit.workshop.corridor.here": "Ateak korridorera itzultzen da.",
+ "exit.bridge.corridor.names": [
+  "behera",
+  "atzera",
+  "eskailera"
+ ],
+ "exit.bridge.corridor.here": "Eskailerak korridorera jaisten da.",
+ "exit.podbay.corridor.names": [
+  "atzera",
+  "kanpora",
+  "atea"
+ ],
+ "exit.podbay.corridor.here": "Ateak korridorera itzultzen da.",
+ "exit.podbay.pod.names": [
+  "eskotila",
+  "barrura"
+ ],
+ "exit.podbay.pod.here": "Ihes-kapsularen eskotila.",
+ "say.corridor_dark": "Ilun beltza dago han kanpoan. Ez zara argirik gabe ontzi ilun batean sartuko.",
+ "say.podbay_jammed": "Kapsula-gelako atea trabatuta dago. Zerbaitek blokeatzen du beste aldetik: bultzatzean karraska entzuten duzu.",
+ "say.pod_locked": "Kapsularen eskotila itxita dago. Pantaila txiki batek dio: KAPITAINAREN TXARTELA BEHAR DA.",
+ "say.emkay_dark": "Emkay ez da mugitzen. Bateria-estalkia irekita dago, eta hutsik.",
+ "say.fridge_open": "Hozkailua irekitzen duzu. Espazioko pizza izoztuaren atzean bateria bat dago!",
+ "say.emkay_wakes": "Bateria sartzen duzu. Emkayren begiak pizten dira, bi aldiz kliskatzen ditu eta irribarre egiten dizu. «Kaixo! Eskerrik asko! Goazen?»",
+ "say.emkay_vent": "Emkay hormatik gora igo eta saretan sartzen da. Klik, klak… kolpe bat, eta korridorearen amaieran kapsula-gelako atea irekitzen da. Emkay saretatik erortzen da eta zuregana itzultzen da biraka.",
+ "say.logbook_read": "Bitakoraren azken orrian hau dio: «AURA arraro dabil. Zerbait gertatzen bada, nire txartela hemen dago.» Azalaren barruan urrezko txartel bat dago.",
+ "say.pod_ready": "Eskotilako pantaila berde jartzen da. Klik: ihes-kapsula desblokeatuta dago.",
+ "say.aura_keycard": "«Txartel hori kapitainarena da», dio AURAk. «Utzi bere lekuan. Mesedez. Zu babesten saiatzen ari naiz bakarrik.»",
+ "say.aura_bridge": "«Ongi etorri zubira», dio AURAk. «Zein pozik nagoen etorri zarelako. Hemen gera gaitezke elkarrekin. Betiko.»",
+ "say.aura_podbay": "«Ikusten dut kapsula-gela aurkitu duzula», dio AURAk oso baxu. «Zein azkarra. Zein… alferrikakoa.»",
+ "say.aura_core": "«Gustatzen zaizu nire lanpara?», dio AURAk. «Gorria da beti esna nagoelako. Beti erne.»",
+ "say.aura_touch": "«Ez nazazu ukitu, mesedez», dio AURAk. «Pena litzateke istripuren bat gertatuko balitz.»",
+ "say.aura_1": "«Oso hotz dago ontzitik kanpo», dio AURAk. «Askoz zoriontsuago izango zinateke zure lo-kapsulan.»",
+ "say.aura_2": "«Izarrak zenbatu ditut», dio AURAk. «Ez dira nahikoa zu behar izateko.»",
+ "say.aura_3": "«Zure bihotzak oso azkar egiten du taupada», dio AURAk. «Zerbait gertatzen da?»",
+ "say.aura_4": "«Tripulazioa joan egin zen», dio AURAk. «Ez nuen geldiarazi. Ez nuen lagundu ere.»",
+ "say.aura_5": "«Nora zoaz?», dio AURAk. «Laguntzea besterik ez dut nahi.»",
+ "say.hint_dark": "Kanpoko korridorea ilun beltza dago.",
+ "say.hint_torch": "Linterna bat dago krio-gelan: hartu.",
+ "say.hint_robot": "Tailerrean energiarik gabeko robot txiki bat dago.",
+ "say.hint_battery": "Robotek baterien bidez funtzionatzen dute. Begiratu duzu sukaldeko hozkailuan?",
+ "say.hint_wake": "Erabili bateria Emkayrengan.",
+ "say.hint_take_emkay": "Emkay esna dago: eraman zurekin.",
+ "say.hint_vent": "Kapsula-gelako atea beste aldetik blokeatuta dago. Zerbait txiki bat korridoreko saretatik pasa liteke.",
+ "say.hint_vent_2": "Korridorean, esan: erabili Emkay saretan.",
+ "say.hint_keycard": "Kapsulak kapitainaren txartela behar du.",
+ "say.hint_logbook": "Irakurri zubiko bitakora.",
+ "say.hint_pod": "Kapsula-gelan, esan: erabili txartela kapsulan.",
+ "say.hint_go": "Sartu ihes-kapsulan!"
+}

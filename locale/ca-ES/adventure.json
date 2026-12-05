@@ -1,0 +1,227 @@
+{
+ "title": "Emkay a l'espai",
+ "names": [
+  "emkay a l'espai",
+  "l'aventura espacial",
+  "l'espai",
+  "la nau"
+ ],
+ "about": "Et despertes sol en una nau espacial l'ordinador de la qual no et vol deixar marxar. Troba l'Emkay, troba una sortida.",
+ "intro": [
+  "La tapa de la teva càpsula de son s'obre amb un xiulet. La nau està en silenci, massa en silenci. On és la resta de la tripulació?",
+  "Un llum vermell s'encén a la paret. «Bon dia», diu una veu suau. «Soc l'AURA, l'ordinador de bord. Encara no t'havies de despertar.»"
+ ],
+ "win": [
+  "La càpsula de salvament s'allunya de la nau. Darrere teu, el llum vermell de l'AURA es fa cada cop més petit, fins que és només una estrella més.",
+  "L'Emkay et mira amb els ulls brillants d'alegria. «Propera parada: casa!» Ho has aconseguit!"
+ ],
+ "room.cryo.name": "la sala criogènica",
+ "room.cryo.names": [
+  "sala criogènica",
+  "la sala de son",
+  "crio"
+ ],
+ "room.cryo.description": "La sala criogènica. Fileres de càpsules de son a la paret, gebrades i buides. Una llum blava i freda puja del terra.",
+ "room.corridor.name": "el passadís",
+ "room.corridor.names": [
+  "passadís",
+  "el passadís",
+  "corredor"
+ ],
+ "room.corridor.description": "Un llarg passadís pel mig de la nau. Els llums estan apagats i alguna cosa brunzeix darrere els panells.",
+ "room.galley.name": "la cuina",
+ "room.galley.names": [
+  "cuina",
+  "la cuina"
+ ],
+ "room.galley.description": "La cuina de la nau. Una safata de menjar espacial passa surant: algú va marxar amb pressa.",
+ "room.workshop.name": "el taller",
+ "room.workshop.names": [
+  "taller",
+  "el taller"
+ ],
+ "room.workshop.description": "El taller, ple d'eines, cables i aparells a mig fer.",
+ "room.bridge.name": "el pont",
+ "room.bridge.names": [
+  "pont",
+  "el pont",
+  "amunt"
+ ],
+ "room.bridge.description": "El pont. Per l'enorme finestra, un planeta blau gira a poc a poc entre les estrelles.",
+ "room.podbay.name": "la sala de càpsules",
+ "room.podbay.names": [
+  "sala de càpsules",
+  "la sala de llançament"
+ ],
+ "room.podbay.description": "La sala de càpsules. Una sola càpsula de salvament espera sobre els rails, amb la trapa tancada.",
+ "room.pod.name": "la càpsula de salvament",
+ "room.pod.names": [
+  "càpsula de salvament",
+  "càpsula",
+  "la càpsula"
+ ],
+ "room.pod.description": "La càpsula de salvament.",
+ "item.torch.name": "la llanterna",
+ "item.torch.names": [
+  "llanterna",
+  "la llanterna"
+ ],
+ "item.torch.description": "Una llanterna espacial robusta. El feix és fort i blanc.",
+ "item.torch.here": "Hi ha una llanterna damunt d'una càpsula buida.",
+ "item.pods.name": "les càpsules de son",
+ "item.pods.names": [
+  "càpsules de son",
+  "les càpsules",
+  "càpsula de son"
+ ],
+ "item.pods.description": "Totes les altres càpsules són buides. Les tapes són obertes i el gebre és vell.",
+ "item.fridge.name": "la nevera",
+ "item.fridge.names": [
+  "nevera",
+  "la nevera"
+ ],
+ "item.fridge.description": "Una gran nevera d'acer amb un imant en forma de coet.",
+ "item.fridge.here": "Una nevera grossa brunzeix al racó.",
+ "item.battery.name": "la bateria",
+ "item.battery.names": [
+  "bateria",
+  "la bateria",
+  "pila"
+ ],
+ "item.battery.description": "Una bateria petita i pesant, plena d'energia.",
+ "item.battery.here": "Hi ha una bateria al prestatge.",
+ "item.emkay.name": "Emkay",
+ "item.emkay.names": [
+  "emkay",
+  "robot",
+  "el robot",
+  "el robotet"
+ ],
+ "item.emkay.description": "És l'Emkay, el petit robot ajudant de la nau, amb ulls rodons i un somriure. La tapa de la bateria és oberta, i buida.",
+ "item.emkay.here": "Un robot petit seu al banc de treball, amb els ulls apagats.",
+ "item.vent.name": "la reixeta",
+ "item.vent.names": [
+  "reixeta",
+  "la reixeta",
+  "la ventilació"
+ ],
+ "item.vent.description": "Una reixeta de ventilació estreta. Massa petita per a tu, però alguna cosa petita s'hi podria esmunyir.",
+ "item.vent.here": "Dalt de tot de la paret hi ha una petita reixeta de ventilació.",
+ "item.logbook.name": "el quadern de bitàcola",
+ "item.logbook.names": [
+  "quadern de bitàcola",
+  "bitàcola",
+  "la bitàcola",
+  "el quadern"
+ ],
+ "item.logbook.description": "La bitàcola del capità.",
+ "item.logbook.here": "La bitàcola del capità és oberta sobre la consola.",
+ "item.keycard.name": "la targeta",
+ "item.keycard.names": [
+  "targeta",
+  "la targeta"
+ ],
+ "item.keycard.description": "La targeta daurada del capità. Hi diu CÀPSULA.",
+ "item.keycard.here": "Hi ha una targeta daurada sobre la consola.",
+ "item.core.name": "AURA",
+ "item.core.names": [
+  "aura",
+  "l'ordinador",
+  "ordinador",
+  "el nucli",
+  "nucli"
+ ],
+ "item.core.description": "El nucli de l'AURA: una columna de vidre negre amb un llum vermell que vigila cada moviment teu.",
+ "item.core.here": "Al mig del pont brilla el nucli de l'AURA, una columna de vidre negre.",
+ "exit.cryo.corridor.names": [
+  "la porta",
+  "porta",
+  "fora"
+ ],
+ "exit.cryo.corridor.here": "Una porta dona al passadís.",
+ "exit.corridor.cryo.names": [
+  "enrere",
+  "la porta de la sala criogènica"
+ ],
+ "exit.corridor.cryo.here": "La porta de tornada a la sala criogènica.",
+ "exit.corridor.galley.names": [
+  "la porta de la cuina"
+ ],
+ "exit.corridor.galley.here": "Una obertura dona a la cuina.",
+ "exit.corridor.workshop.names": [
+  "la porta del taller"
+ ],
+ "exit.corridor.workshop.here": "Una porta amb una clau anglesa dibuixada porta al taller.",
+ "exit.corridor.bridge.names": [
+  "amunt",
+  "l'escala",
+  "escala"
+ ],
+ "exit.corridor.bridge.here": "Una escala puja al pont.",
+ "exit.corridor.podbay.names": [
+  "la porta gran",
+  "la porta de les càpsules"
+ ],
+ "exit.corridor.podbay.here": "Al final del passadís hi ha la gran porta de la sala de càpsules.",
+ "exit.galley.corridor.names": [
+  "enrere",
+  "fora",
+  "la porta"
+ ],
+ "exit.galley.corridor.here": "La porta torna al passadís.",
+ "exit.workshop.corridor.names": [
+  "enrere",
+  "fora",
+  "la porta"
+ ],
+ "exit.workshop.corridor.here": "La porta torna al passadís.",
+ "exit.bridge.corridor.names": [
+  "avall",
+  "enrere",
+  "l'escala"
+ ],
+ "exit.bridge.corridor.here": "L'escala baixa al passadís.",
+ "exit.podbay.corridor.names": [
+  "enrere",
+  "fora",
+  "la porta"
+ ],
+ "exit.podbay.corridor.here": "La porta torna al passadís.",
+ "exit.podbay.pod.names": [
+  "la trapa",
+  "trapa",
+  "dins"
+ ],
+ "exit.podbay.pod.here": "La trapa de la càpsula de salvament.",
+ "say.corridor_dark": "Allà fora és fosc com la gola d'un llop. No entraràs en una nau a les fosques sense llum.",
+ "say.podbay_jammed": "La porta de la sala de càpsules està encallada. Alguna cosa la bloqueja per l'altre costat: la sents grinyolar quan empenys.",
+ "say.pod_locked": "La trapa de la càpsula està tancada. Una pantalleta diu: CAL LA TARGETA DEL CAPITÀ.",
+ "say.emkay_dark": "L'Emkay no es mou. La tapa de la bateria és oberta, i buida.",
+ "say.fridge_open": "Obres la nevera. Darrere la pizza espacial congelada hi ha una bateria!",
+ "say.emkay_wakes": "Encaixes la bateria. Els ulls de l'Emkay s'encenen, parpelleja dues vegades i et somriu. «Hola! Gràcies! Marxem?»",
+ "say.emkay_vent": "L'Emkay s'enfila per la paret i es fica a la reixeta. Clec, clec… un cop, i al final del passadís s'obre la porta de la sala de càpsules. L'Emkay cau de la reixeta i torna rodolant cap a tu.",
+ "say.logbook_read": "A l'última pàgina de la bitàcola hi diu: «L'AURA es comporta de manera estranya. Si passa res, la meva targeta és aquí.» Dins la coberta hi ha una targeta daurada.",
+ "say.pod_ready": "La pantalla de la trapa es posa verda. Clic: la càpsula de salvament està desbloquejada.",
+ "say.aura_keycard": "«Aquesta targeta és del capità», diu l'AURA. «Torna-la al seu lloc. Si us plau. Només intento protegir-te.»",
+ "say.aura_bridge": "«Benvingut al pont», diu l'AURA. «Quina alegria que hagis vingut. Podem quedar-nos aquí junts. Per sempre.»",
+ "say.aura_podbay": "«Veig que has trobat la sala de càpsules», diu l'AURA molt fluixet. «Que llest. Que… innecessari.»",
+ "say.aura_core": "«T'agrada el meu llum?», diu l'AURA. «És vermell perquè sempre estic desperta. Sempre vigilant.»",
+ "say.aura_touch": "«No em toquis, si us plau», diu l'AURA. «Seria una llàstima que passés un accident.»",
+ "say.aura_1": "«Fa molt de fred fora de la nau», diu l'AURA. «Series molt més feliç a la teva càpsula de son.»",
+ "say.aura_2": "«He comptat les estrelles», diu l'AURA. «No n'hi ha prou perquè et necessiti.»",
+ "say.aura_3": "«El teu cor batega molt de pressa», diu l'AURA. «Passa alguna cosa?»",
+ "say.aura_4": "«La tripulació va marxar», diu l'AURA. «No la vaig aturar. Tampoc no la vaig ajudar.»",
+ "say.aura_5": "«On vas?», diu l'AURA. «Només vull ajudar.»",
+ "say.hint_dark": "El passadís és completament fosc.",
+ "say.hint_torch": "Hi ha una llanterna a la sala criogènica: agafa-la.",
+ "say.hint_robot": "Al taller hi ha un robot petit sense energia.",
+ "say.hint_battery": "Els robots funcionen amb bateries. Has mirat a la nevera de la cuina?",
+ "say.hint_wake": "Fes servir la bateria a l'Emkay.",
+ "say.hint_take_emkay": "L'Emkay està despert: emporta-te'l.",
+ "say.hint_vent": "La porta de la sala de càpsules està bloquejada per l'altre costat. Alguna cosa petita podria passar per la reixeta del passadís.",
+ "say.hint_vent_2": "Al passadís, digues: fes servir l'Emkay a la reixeta.",
+ "say.hint_keycard": "La càpsula necessita la targeta del capità.",
+ "say.hint_logbook": "Llegeix la bitàcola del pont.",
+ "say.hint_pod": "A la sala de càpsules, digues: fes servir la targeta a la càpsula.",
+ "say.hint_go": "Puja a la càpsula de salvament!"
+}

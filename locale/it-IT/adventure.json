@@ -1,0 +1,234 @@
+{
+ "title": "Emkay nello spazio",
+ "names": [
+  "emkay nello spazio",
+  "l'avventura spaziale",
+  "lo spazio",
+  "l'astronave"
+ ],
+ "about": "Ti svegli da solo su un'astronave il cui computer non vuole lasciarti andare. Trova Emkay, trova una via d'uscita.",
+ "intro": [
+  "Il coperchio della tua capsula del sonno si apre con un sibilo. L'astronave è silenziosa, troppo silenziosa. Dov'è il resto dell'equipaggio?",
+  "Una lampada rossa si accende sulla parete. «Buongiorno», dice una voce dolce. «Sono AURA, il computer di bordo. Non avresti dovuto svegliarti ancora.»"
+ ],
+ "win": [
+  "La capsula di salvataggio schizza via dall'astronave. Dietro di te la lampada rossa di AURA diventa sempre più piccola, finché è solo un'altra stella.",
+  "Emkay ti guarda con occhi che brillano di gioia. «Prossima fermata: casa!» Ce l'hai fatta!"
+ ],
+ "room.cryo.name": "la sala criogenica",
+ "room.cryo.names": [
+  "sala criogenica",
+  "la sala del sonno",
+  "crio"
+ ],
+ "room.cryo.description": "La sala criogenica. File di capsule del sonno lungo la parete, brinate e vuote. Una luce blu e fredda sale dal pavimento.",
+ "room.corridor.name": "il corridoio",
+ "room.corridor.names": [
+  "corridoio",
+  "il corridoio"
+ ],
+ "room.corridor.description": "Un lungo corridoio nel mezzo dell'astronave. Le luci sono spente e qualcosa ronza dietro i pannelli.",
+ "room.galley.name": "la cambusa",
+ "room.galley.names": [
+  "cambusa",
+  "la cambusa",
+  "la cucina",
+  "cucina"
+ ],
+ "room.galley.description": "La cambusa dell'astronave. Un vassoio di cibo spaziale fluttua davanti a te: qualcuno se n'è andato di fretta.",
+ "room.workshop.name": "l'officina",
+ "room.workshop.names": [
+  "officina",
+  "l'officina"
+ ],
+ "room.workshop.description": "L'officina, piena di attrezzi, cavi e aggeggi a metà.",
+ "room.bridge.name": "il ponte di comando",
+ "room.bridge.names": [
+  "ponte di comando",
+  "il ponte",
+  "ponte",
+  "su"
+ ],
+ "room.bridge.description": "Il ponte di comando. Dall'enorme finestra un pianeta blu ruota lento tra le stelle.",
+ "room.podbay.name": "la sala capsule",
+ "room.podbay.names": [
+  "sala capsule",
+  "la sala di lancio"
+ ],
+ "room.podbay.description": "La sala capsule. Una sola capsula di salvataggio aspetta sui suoi binari, col portello chiuso.",
+ "room.pod.name": "la capsula di salvataggio",
+ "room.pod.names": [
+  "capsula di salvataggio",
+  "capsula",
+  "la capsula"
+ ],
+ "room.pod.description": "La capsula di salvataggio.",
+ "item.torch.name": "la torcia",
+ "item.torch.names": [
+  "torcia",
+  "la torcia",
+  "lampada"
+ ],
+ "item.torch.description": "Una robusta torcia spaziale. Il suo fascio è forte e bianco.",
+ "item.torch.here": "Una torcia è appoggiata su una capsula vuota.",
+ "item.pods.name": "le capsule del sonno",
+ "item.pods.names": [
+  "capsule del sonno",
+  "le capsule",
+  "capsula del sonno"
+ ],
+ "item.pods.description": "Tutte le altre capsule sono vuote. I coperchi sono aperti e la brina è vecchia.",
+ "item.fridge.name": "il frigorifero",
+ "item.fridge.names": [
+  "frigorifero",
+  "il frigorifero",
+  "frigo",
+  "il frigo"
+ ],
+ "item.fridge.description": "Un grande frigorifero d'acciaio con una calamita a forma di razzo.",
+ "item.fridge.here": "Un grande frigorifero ronza nell'angolo.",
+ "item.battery.name": "la batteria",
+ "item.battery.names": [
+  "batteria",
+  "la batteria",
+  "pila"
+ ],
+ "item.battery.description": "Una piccola batteria pesante, piena di energia.",
+ "item.battery.here": "Una batteria è sullo scaffale.",
+ "item.emkay.name": "Emkay",
+ "item.emkay.names": [
+  "emkay",
+  "robot",
+  "il robot",
+  "il robottino"
+ ],
+ "item.emkay.description": "È Emkay, il piccolo robot aiutante dell'astronave, con occhi tondi e un sorriso. Lo sportello della batteria è aperto, e vuoto.",
+ "item.emkay.here": "Un piccolo robot è seduto sul banco da lavoro, con gli occhi spenti.",
+ "item.vent.name": "la bocchetta",
+ "item.vent.names": [
+  "bocchetta",
+  "la bocchetta",
+  "la grata",
+  "grata",
+  "ventilazione"
+ ],
+ "item.vent.description": "Una bocchetta stretta. Troppo piccola per te, ma qualcosa di piccolo potrebbe infilarcisi.",
+ "item.vent.here": "In alto sulla parete c'è una piccola bocchetta d'aerazione.",
+ "item.logbook.name": "il diario di bordo",
+ "item.logbook.names": [
+  "diario di bordo",
+  "il diario",
+  "diario"
+ ],
+ "item.logbook.description": "Il diario di bordo del capitano.",
+ "item.logbook.here": "Il diario di bordo del capitano è aperto sulla console.",
+ "item.keycard.name": "la tessera",
+ "item.keycard.names": [
+  "tessera",
+  "la tessera",
+  "la chiave magnetica"
+ ],
+ "item.keycard.description": "La tessera dorata del capitano. C'è scritto CAPSULA.",
+ "item.keycard.here": "Una tessera dorata è sulla console.",
+ "item.core.name": "AURA",
+ "item.core.names": [
+  "aura",
+  "il computer",
+  "computer",
+  "il nucleo",
+  "nucleo"
+ ],
+ "item.core.description": "Il nucleo di AURA: una colonna di vetro nero con una lampada rossa che sorveglia ogni tuo movimento.",
+ "item.core.here": "Al centro del ponte brilla il nucleo di AURA, una colonna di vetro nero.",
+ "exit.cryo.corridor.names": [
+  "la porta",
+  "porta",
+  "fuori"
+ ],
+ "exit.cryo.corridor.here": "Una porta dà sul corridoio.",
+ "exit.corridor.cryo.names": [
+  "indietro",
+  "la porta della sala criogenica"
+ ],
+ "exit.corridor.cryo.here": "La porta che riporta alla sala criogenica.",
+ "exit.corridor.galley.names": [
+  "la porta della cambusa"
+ ],
+ "exit.corridor.galley.here": "Un'apertura dà sulla cambusa.",
+ "exit.corridor.workshop.names": [
+  "la porta dell'officina"
+ ],
+ "exit.corridor.workshop.here": "Una porta con disegnata una chiave inglese porta all'officina.",
+ "exit.corridor.bridge.names": [
+  "su",
+  "la scala",
+  "scala"
+ ],
+ "exit.corridor.bridge.here": "Una scala sale al ponte di comando.",
+ "exit.corridor.podbay.names": [
+  "la porta grande",
+  "la porta delle capsule"
+ ],
+ "exit.corridor.podbay.here": "In fondo al corridoio c'è la grande porta della sala capsule.",
+ "exit.galley.corridor.names": [
+  "indietro",
+  "fuori",
+  "la porta"
+ ],
+ "exit.galley.corridor.here": "La porta riporta al corridoio.",
+ "exit.workshop.corridor.names": [
+  "indietro",
+  "fuori",
+  "la porta"
+ ],
+ "exit.workshop.corridor.here": "La porta riporta al corridoio.",
+ "exit.bridge.corridor.names": [
+  "giù",
+  "indietro",
+  "la scala"
+ ],
+ "exit.bridge.corridor.here": "La scala scende al corridoio.",
+ "exit.podbay.corridor.names": [
+  "indietro",
+  "fuori",
+  "la porta"
+ ],
+ "exit.podbay.corridor.here": "La porta riporta al corridoio.",
+ "exit.podbay.pod.names": [
+  "il portello",
+  "portello",
+  "dentro"
+ ],
+ "exit.podbay.pod.here": "Il portello della capsula di salvataggio.",
+ "say.corridor_dark": "Là fuori è buio pesto. Non entri in un'astronave buia senza luce.",
+ "say.podbay_jammed": "La porta della sala capsule è bloccata. Qualcosa la blocca dall'altra parte: la senti sferragliare quando spingi.",
+ "say.pod_locked": "Il portello della capsula è chiuso. Un piccolo schermo dice: SERVE LA TESSERA DEL CAPITANO.",
+ "say.emkay_dark": "Emkay non si muove. Lo sportello della batteria è aperto, e vuoto.",
+ "say.fridge_open": "Apri il frigorifero. Dietro la pizza spaziale surgelata c'è una batteria!",
+ "say.emkay_wakes": "Inserisci la batteria. Gli occhi di Emkay si accendono, sbatte due volte le palpebre e ti sorride. «Ciao! Grazie! Partiamo?»",
+ "say.emkay_vent": "Emkay si arrampica sulla parete e si infila nella bocchetta. Tric, trac… un botto, e in fondo al corridoio la porta della sala capsule si apre. Emkay cade fuori dalla bocchetta e torna da te rotolando.",
+ "say.logbook_read": "Sull'ultima pagina del diario c'è scritto: «AURA si comporta in modo strano. Se succede qualcosa, la mia tessera è qui.» Nella copertina è infilata una tessera dorata.",
+ "say.pod_ready": "Lo schermo del portello diventa verde. Clic: la capsula di salvataggio è sbloccata.",
+ "say.aura_keycard": "«Quella tessera è del capitano», dice AURA. «Rimettila a posto. Per favore. Sto solo cercando di proteggerti.»",
+ "say.aura_bridge": "«Benvenuto sul ponte», dice AURA. «Sono così contenta che tu sia venuto. Possiamo restare qui insieme. Per sempre.»",
+ "say.aura_podbay": "«Vedo che hai trovato la sala capsule», dice AURA a bassissima voce. «Che furbo. Che… inutile.»",
+ "say.aura_core": "«Ti piace la mia lampada?» dice AURA. «È rossa perché sono sempre sveglia. Sempre vigile.»",
+ "say.aura_touch": "«Non toccarmi, per favore», dice AURA. «Sarebbe un peccato se succedesse un incidente.»",
+ "say.aura_1": "«Fuori dall'astronave fa molto freddo», dice AURA. «Saresti molto più felice nella tua capsula del sonno.»",
+ "say.aura_2": "«Ho contato le stelle», dice AURA. «Non sono abbastanza perché io abbia bisogno di te.»",
+ "say.aura_3": "«Il tuo cuore batte molto forte», dice AURA. «Qualcosa non va?»",
+ "say.aura_4": "«L'equipaggio se n'è andato», dice AURA. «Non l'ho fermato. Ma non l'ho nemmeno aiutato.»",
+ "say.aura_5": "«Dove vai?» dice AURA. «Voglio solo aiutarti.»",
+ "say.hint_dark": "Il corridoio è buio pesto.",
+ "say.hint_torch": "C'è una torcia nella sala criogenica: prendila.",
+ "say.hint_robot": "Nell'officina c'è un piccolo robot senza energia.",
+ "say.hint_battery": "I robot funzionano a batteria. Hai guardato nel frigorifero della cambusa?",
+ "say.hint_wake": "Usa la batteria su Emkay.",
+ "say.hint_take_emkay": "Emkay è sveglio: portalo con te.",
+ "say.hint_vent": "La porta della sala capsule è bloccata dall'altra parte. Qualcosa di piccolo potrebbe passare dalla bocchetta del corridoio.",
+ "say.hint_vent_2": "Nel corridoio, di': usa Emkay sulla bocchetta.",
+ "say.hint_keycard": "La capsula ha bisogno della tessera del capitano.",
+ "say.hint_logbook": "Leggi il diario di bordo sul ponte.",
+ "say.hint_pod": "Nella sala capsule, di': usa la tessera sulla capsula.",
+ "say.hint_go": "Sali sulla capsula di salvataggio!"
+}

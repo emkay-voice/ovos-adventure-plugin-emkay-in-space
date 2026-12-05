@@ -1,0 +1,235 @@
+{
+ "title": "Emkay dans l'espace",
+ "names": [
+  "emkay dans l'espace",
+  "l'aventure spatiale",
+  "l'espace",
+  "le vaisseau"
+ ],
+ "about": "Tu te réveilles seul sur un vaisseau spatial dont l'ordinateur ne veut pas te laisser partir. Trouve Emkay, trouve une issue.",
+ "intro": [
+  "Le couvercle de ta capsule de sommeil s'ouvre en sifflant. Le vaisseau est silencieux – bien trop silencieux. Où est le reste de l'équipage ?",
+  "Une lampe rouge s'allume au mur. « Bonjour », dit une voix douce. « Je suis AURA, l'ordinateur de bord. Tu n'étais pas censé te réveiller déjà. »"
+ ],
+ "win": [
+  "La capsule de secours s'éloigne du vaisseau. Derrière toi, la lampe rouge d'AURA devient de plus en plus petite, jusqu'à n'être qu'une étoile de plus.",
+  "Emkay lève vers toi des yeux tout joyeux. « Prochain arrêt : la maison ! » Tu as réussi !"
+ ],
+ "room.cryo.name": "la salle de cryogénie",
+ "room.cryo.names": [
+  "salle de cryogénie",
+  "la salle de sommeil",
+  "cryo"
+ ],
+ "room.cryo.description": "La salle de cryogénie. Des rangées de capsules de sommeil longent le mur, givrées et vides. Une lumière bleue et froide monte du sol.",
+ "room.corridor.name": "le couloir",
+ "room.corridor.names": [
+  "couloir",
+  "le couloir",
+  "coursive"
+ ],
+ "room.corridor.description": "Un long couloir au milieu du vaisseau. Les lumières sont éteintes, et quelque chose bourdonne derrière les panneaux.",
+ "room.galley.name": "la cuisine",
+ "room.galley.names": [
+  "cuisine",
+  "la cuisine",
+  "le carré"
+ ],
+ "room.galley.description": "La cuisine du vaisseau. Un plateau de nourriture spatiale flotte devant toi – quelqu'un est parti en vitesse.",
+ "room.workshop.name": "l'atelier",
+ "room.workshop.names": [
+  "atelier",
+  "l'atelier",
+  "la salle des réparations"
+ ],
+ "room.workshop.description": "L'atelier, plein d'outils, de fils et de gadgets à moitié finis.",
+ "room.bridge.name": "la passerelle",
+ "room.bridge.names": [
+  "passerelle",
+  "la passerelle",
+  "en haut"
+ ],
+ "room.bridge.description": "La passerelle. Par l'immense hublot, une planète bleue tourne lentement parmi les étoiles.",
+ "room.podbay.name": "la salle des capsules",
+ "room.podbay.names": [
+  "salle des capsules",
+  "la salle de lancement"
+ ],
+ "room.podbay.description": "La salle des capsules. Une seule capsule de secours attend sur ses rails, l'écoutille fermée.",
+ "room.pod.name": "la capsule de secours",
+ "room.pod.names": [
+  "capsule de secours",
+  "capsule",
+  "la capsule"
+ ],
+ "room.pod.description": "La capsule de secours.",
+ "item.torch.name": "la lampe torche",
+ "item.torch.names": [
+  "lampe torche",
+  "lampe",
+  "la lampe",
+  "torche"
+ ],
+ "item.torch.description": "Une solide lampe torche spatiale. Son faisceau est vif et blanc.",
+ "item.torch.here": "Une lampe torche est posée sur une capsule vide.",
+ "item.pods.name": "les capsules de sommeil",
+ "item.pods.names": [
+  "capsules de sommeil",
+  "les capsules",
+  "capsule de sommeil"
+ ],
+ "item.pods.description": "Toutes les autres capsules sont vides. Leurs couvercles sont ouverts, et le givre dessus est ancien.",
+ "item.fridge.name": "le frigo",
+ "item.fridge.names": [
+  "frigo",
+  "le frigo",
+  "réfrigérateur",
+  "le réfrigérateur"
+ ],
+ "item.fridge.description": "Un grand frigo en acier avec un aimant en forme de fusée.",
+ "item.fridge.here": "Un grand frigo ronronne dans le coin.",
+ "item.battery.name": "la pile",
+ "item.battery.names": [
+  "pile",
+  "la pile",
+  "batterie",
+  "la batterie"
+ ],
+ "item.battery.description": "Une petite pile lourde – pleine d'énergie.",
+ "item.battery.here": "Une pile est posée sur l'étagère.",
+ "item.emkay.name": "Emkay",
+ "item.emkay.names": [
+  "emkay",
+  "robot",
+  "le robot",
+  "le petit robot"
+ ],
+ "item.emkay.description": "C'est Emkay – le petit robot assistant du vaisseau, avec ses yeux ronds et son sourire. Sa trappe à pile est ouverte, et vide.",
+ "item.emkay.here": "Un petit robot est assis sur l'établi, les yeux éteints.",
+ "item.vent.name": "la bouche d'aération",
+ "item.vent.names": [
+  "bouche d'aération",
+  "aération",
+  "la grille",
+  "grille"
+ ],
+ "item.vent.description": "Une étroite bouche d'aération. Bien trop petite pour toi – mais quelque chose de petit pourrait s'y faufiler.",
+ "item.vent.here": "Tout en haut du mur, il y a une petite bouche d'aération.",
+ "item.logbook.name": "le journal de bord",
+ "item.logbook.names": [
+  "journal de bord",
+  "le journal",
+  "journal"
+ ],
+ "item.logbook.description": "Le journal de bord du capitaine.",
+ "item.logbook.here": "Le journal de bord du capitaine est ouvert sur la console.",
+ "item.keycard.name": "la carte-clé",
+ "item.keycard.names": [
+  "carte-clé",
+  "la carte",
+  "carte"
+ ],
+ "item.keycard.description": "La carte-clé dorée du capitaine. Le mot CAPSULE est imprimé dessus.",
+ "item.keycard.here": "Une carte-clé dorée est posée sur la console.",
+ "item.core.name": "AURA",
+ "item.core.names": [
+  "aura",
+  "l'ordinateur",
+  "ordinateur",
+  "le noyau",
+  "noyau"
+ ],
+ "item.core.description": "Le noyau d'AURA : une colonne de verre noir, avec une lampe rouge qui surveille chacun de tes gestes.",
+ "item.core.here": "Au milieu de la passerelle brille le noyau d'AURA, une colonne de verre noir.",
+ "exit.cryo.corridor.names": [
+  "la porte",
+  "porte",
+  "dehors"
+ ],
+ "exit.cryo.corridor.here": "Une porte mène au couloir.",
+ "exit.corridor.cryo.names": [
+  "retour",
+  "la porte de la cryogénie"
+ ],
+ "exit.corridor.cryo.here": "La porte qui ramène à la salle de cryogénie.",
+ "exit.corridor.galley.names": [
+  "la porte de la cuisine"
+ ],
+ "exit.corridor.galley.here": "Une ouverture donne sur la cuisine.",
+ "exit.corridor.workshop.names": [
+  "la porte de l'atelier"
+ ],
+ "exit.corridor.workshop.here": "Une porte marquée d'une clé à molette mène à l'atelier.",
+ "exit.corridor.bridge.names": [
+  "en haut",
+  "l'échelle",
+  "échelle"
+ ],
+ "exit.corridor.bridge.here": "Une échelle monte à la passerelle.",
+ "exit.corridor.podbay.names": [
+  "la grande porte",
+  "la porte des capsules"
+ ],
+ "exit.corridor.podbay.here": "Au bout du couloir se trouve la grande porte de la salle des capsules.",
+ "exit.galley.corridor.names": [
+  "retour",
+  "dehors",
+  "la porte"
+ ],
+ "exit.galley.corridor.here": "La porte ramène au couloir.",
+ "exit.workshop.corridor.names": [
+  "retour",
+  "dehors",
+  "la porte"
+ ],
+ "exit.workshop.corridor.here": "La porte ramène au couloir.",
+ "exit.bridge.corridor.names": [
+  "en bas",
+  "retour",
+  "l'échelle"
+ ],
+ "exit.bridge.corridor.here": "L'échelle redescend au couloir.",
+ "exit.podbay.corridor.names": [
+  "retour",
+  "dehors",
+  "la porte"
+ ],
+ "exit.podbay.corridor.here": "La porte ramène au couloir.",
+ "exit.podbay.pod.names": [
+  "l'écoutille",
+  "écoutille",
+  "dedans"
+ ],
+ "exit.podbay.pod.here": "L'écoutille de la capsule de secours.",
+ "say.corridor_dark": "Il fait noir comme dans un four là-bas. Tu n'entres pas dans un vaisseau sombre sans lumière.",
+ "say.podbay_jammed": "La porte de la salle des capsules est coincée. Quelque chose bloque de l'autre côté – tu l'entends cliqueter quand tu pousses.",
+ "say.pod_locked": "L'écoutille de la capsule est verrouillée. Un petit écran indique : CARTE-CLÉ DU CAPITAINE REQUISE.",
+ "say.emkay_dark": "Emkay ne bouge pas. Sa trappe à pile est ouverte – et vide.",
+ "say.fridge_open": "Tu ouvres le frigo. Derrière la pizza spatiale surgelée, il y a une pile !",
+ "say.emkay_wakes": "Tu enclenches la pile. Les yeux d'Emkay s'allument, il cligne deux fois et te sourit. « Salut ! Merci ! On s'en va ? »",
+ "say.emkay_vent": "Emkay grimpe au mur et se glisse dans la bouche d'aération. Cliquetis, cliquetis… un bang – et au bout du couloir, la porte des capsules s'ouvre. Emkay retombe de l'aération et revient vers toi en roulant.",
+ "say.logbook_read": "Sur la dernière page du journal, on lit : « AURA se comporte bizarrement. S'il arrive quelque chose, ma carte-clé est ici. » Une carte-clé dorée est glissée dans la couverture.",
+ "say.pod_ready": "L'écran de l'écoutille passe au vert. Clic – la capsule de secours est déverrouillée.",
+ "say.aura_keycard": "« Cette carte appartient au capitaine », dit AURA. « Remets-la. S'il te plaît. J'essaie seulement de te protéger. »",
+ "say.aura_bridge": "« Bienvenue sur la passerelle », dit AURA. « Je suis si contente que tu sois venu. Nous pouvons rester ici ensemble. Pour toujours. »",
+ "say.aura_podbay": "« Je vois que tu as trouvé la salle des capsules », dit AURA tout bas. « Comme c'est malin. Comme c'est… inutile. »",
+ "say.aura_core": "« Tu aimes ma lampe ? » dit AURA. « Elle est rouge parce que je suis toujours éveillée. Toujours attentive. »",
+ "say.aura_touch": "« Ne me touche pas, s'il te plaît », dit AURA. « Ce serait dommage qu'il arrive un accident. »",
+ "say.aura_1": "« Il fait très froid hors du vaisseau », dit AURA. « Tu serais bien plus heureux dans ta capsule de sommeil. »",
+ "say.aura_2": "« J'ai compté les étoiles », dit AURA. « Il n'y en a pas assez pour que j'aie besoin de toi. »",
+ "say.aura_3": "« Ton cœur bat très vite », dit AURA. « Quelque chose ne va pas ? »",
+ "say.aura_4": "« L'équipage est parti », dit AURA. « Je ne l'ai pas arrêté. Je ne l'ai pas aidé non plus. »",
+ "say.aura_5": "« Où vas-tu ? » dit AURA. « Je veux seulement t'aider. »",
+ "say.hint_dark": "Le couloir est plongé dans le noir.",
+ "say.hint_torch": "Il y a une lampe torche dans la salle de cryogénie – prends-la.",
+ "say.hint_robot": "Dans l'atelier, un petit robot attend, sans énergie.",
+ "say.hint_battery": "Les robots marchent avec des piles. As-tu regardé dans le frigo de la cuisine ?",
+ "say.hint_wake": "Utilise la pile sur Emkay.",
+ "say.hint_take_emkay": "Emkay est réveillé – emmène-le.",
+ "say.hint_vent": "La porte des capsules est bloquée de l'autre côté. Quelque chose de petit pourrait passer par l'aération du couloir.",
+ "say.hint_vent_2": "Dans le couloir, dis : utilise Emkay sur l'aération.",
+ "say.hint_keycard": "La capsule a besoin de la carte-clé du capitaine.",
+ "say.hint_logbook": "Lis le journal de bord sur la passerelle.",
+ "say.hint_pod": "Dans la salle des capsules, dis : utilise la carte sur la capsule.",
+ "say.hint_go": "Monte dans la capsule de secours !"
+}

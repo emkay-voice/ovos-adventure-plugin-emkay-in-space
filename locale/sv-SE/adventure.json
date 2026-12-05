@@ -1,0 +1,218 @@
+{
+ "title": "Emkay i rymden",
+ "names": [
+  "emkay i rymden",
+  "rymdäventyret",
+  "rymden",
+  "rymdskeppet"
+ ],
+ "about": "Du vaknar ensam på ett rymdskepp vars dator inte vill släppa iväg dig. Hitta Emkay, hitta en väg ut.",
+ "intro": [
+  "Locket på din sovkapsel glider upp med ett väsande. Skeppet är tyst – alldeles för tyst. Var är resten av besättningen?",
+  "En röd lampa tänds på väggen. \"God morgon\", säger en mjuk röst. \"Jag är AURA, skeppets dator. Du skulle inte ha vaknat än.\""
+ ],
+ "win": [
+  "Räddningskapseln skjuts iväg från skeppet. Bakom dig blir AURAs röda lampa mindre och mindre, tills den bara är en stjärna till.",
+  "Emkay tittar upp på dig med glada, lysande ögon. \"Nästa stopp: hem!\" Du klarade det!"
+ ],
+ "room.cryo.name": "kryorummet",
+ "room.cryo.names": [
+  "kryorummet",
+  "sovrummet",
+  "kryo"
+ ],
+ "room.cryo.description": "Kryorummet. Rader av sovkapslar står längs väggen, frostiga och tomma. Kallt blått ljus kommer från golvet.",
+ "room.corridor.name": "korridoren",
+ "room.corridor.names": [
+  "korridoren",
+  "gången"
+ ],
+ "room.corridor.description": "En lång korridor genom skeppets mitt. Ljuset är släckt, och något surrar bakom panelerna.",
+ "room.galley.name": "byssan",
+ "room.galley.names": [
+  "byssan",
+  "köket"
+ ],
+ "room.galley.description": "Skeppets bysse. En bricka rymdmat svävar förbi – någon gav sig av i all hast.",
+ "room.workshop.name": "verkstaden",
+ "room.workshop.names": [
+  "verkstaden",
+  "reparationsrummet"
+ ],
+ "room.workshop.description": "Verkstaden, full av verktyg, sladdar och halvfärdiga prylar.",
+ "room.bridge.name": "bryggan",
+ "room.bridge.names": [
+  "bryggan",
+  "upp"
+ ],
+ "room.bridge.description": "Bryggan. Genom det enorma fönstret snurrar en blå planet sakta bland stjärnorna.",
+ "room.podbay.name": "kapselrummet",
+ "room.podbay.names": [
+  "kapselrummet",
+  "uppskjutningsrummet"
+ ],
+ "room.podbay.description": "Kapselrummet. En enda räddningskapsel väntar på sina skenor med luckan stängd.",
+ "room.pod.name": "räddningskapseln",
+ "room.pod.names": [
+  "räddningskapseln",
+  "kapseln"
+ ],
+ "room.pod.description": "Räddningskapseln.",
+ "item.torch.name": "ficklampan",
+ "item.torch.names": [
+  "ficklampan",
+  "lampan"
+ ],
+ "item.torch.description": "En kraftig rymdficklampa. Strålen är klar och vit.",
+ "item.torch.here": "En ficklampa ligger ovanpå en tom sovkapsel.",
+ "item.pods.name": "sovkapslarna",
+ "item.pods.names": [
+  "sovkapslarna",
+  "kapslarna",
+  "sovkapseln"
+ ],
+ "item.pods.description": "Alla de andra kapslarna är tomma. Locken står öppna, och frosten på dem är gammal.",
+ "item.fridge.name": "kylskåpet",
+ "item.fridge.names": [
+  "kylskåpet",
+  "kylen"
+ ],
+ "item.fridge.description": "Ett stort stålkylskåp med en magnet formad som en raket.",
+ "item.fridge.here": "Ett stort kylskåp surrar i hörnet.",
+ "item.battery.name": "batteriet",
+ "item.battery.names": [
+  "batteriet",
+  "strömcellen"
+ ],
+ "item.battery.description": "Ett litet, tungt batteri – fullt av ström.",
+ "item.battery.here": "Ett batteri ligger på hyllan.",
+ "item.emkay.name": "Emkay",
+ "item.emkay.names": [
+  "emkay",
+  "roboten",
+  "den lilla roboten"
+ ],
+ "item.emkay.description": "Det är Emkay – skeppets lilla hjälprobot, med runda ögon och ett leende. Batteriluckan står öppen, och den är tom.",
+ "item.emkay.here": "En liten robot sitter på arbetsbänken med mörka ögon.",
+ "item.vent.name": "ventilen",
+ "item.vent.names": [
+  "ventilen",
+  "luftventilen",
+  "gallret"
+ ],
+ "item.vent.description": "En smal luftventil. Alldeles för liten för dig – men något litet skulle kunna krypa igenom.",
+ "item.vent.here": "Högt upp på väggen finns en liten luftventil.",
+ "item.logbook.name": "loggboken",
+ "item.logbook.names": [
+  "loggboken",
+  "loggen",
+  "kaptenens loggbok"
+ ],
+ "item.logbook.description": "Kaptenens loggbok.",
+ "item.logbook.here": "Kaptenens loggbok ligger öppen på konsolen.",
+ "item.keycard.name": "nyckelkortet",
+ "item.keycard.names": [
+  "nyckelkortet",
+  "kaptenens nyckelkort",
+  "kortet"
+ ],
+ "item.keycard.description": "Kaptenens gyllene nyckelkort. Det står KAPSEL på det.",
+ "item.keycard.here": "Ett gyllene nyckelkort ligger på konsolen.",
+ "item.core.name": "AURA",
+ "item.core.names": [
+  "aura",
+  "datorn",
+  "kärnan",
+  "skeppets dator"
+ ],
+ "item.core.description": "AURAs kärna: en pelare av svart glas med en röd lampa som ser allt du gör.",
+ "item.core.here": "Mitt på bryggan glöder AURAs kärna, en pelare av svart glas.",
+ "exit.cryo.corridor.names": [
+  "dörren",
+  "ut"
+ ],
+ "exit.cryo.corridor.here": "En dörr leder ut till korridoren.",
+ "exit.corridor.cryo.names": [
+  "tillbaka",
+  "dörren till kryorummet"
+ ],
+ "exit.corridor.cryo.here": "Dörren tillbaka till kryorummet.",
+ "exit.corridor.galley.names": [
+  "dörren till byssan"
+ ],
+ "exit.corridor.galley.here": "En dörröppning leder in till byssan.",
+ "exit.corridor.workshop.names": [
+  "dörren till verkstaden"
+ ],
+ "exit.corridor.workshop.here": "En dörr med en skiftnyckel på leder in till verkstaden.",
+ "exit.corridor.bridge.names": [
+  "upp",
+  "stegen"
+ ],
+ "exit.corridor.bridge.here": "En stege leder upp till bryggan.",
+ "exit.corridor.podbay.names": [
+  "den stora dörren",
+  "dörren till kapselrummet"
+ ],
+ "exit.corridor.podbay.here": "I slutet av korridoren finns den stora dörren till kapselrummet.",
+ "exit.galley.corridor.names": [
+  "tillbaka",
+  "ut",
+  "dörren"
+ ],
+ "exit.galley.corridor.here": "Dörren leder tillbaka till korridoren.",
+ "exit.workshop.corridor.names": [
+  "tillbaka",
+  "ut",
+  "dörren"
+ ],
+ "exit.workshop.corridor.here": "Dörren leder tillbaka till korridoren.",
+ "exit.bridge.corridor.names": [
+  "ner",
+  "tillbaka",
+  "stegen"
+ ],
+ "exit.bridge.corridor.here": "Stegen leder ner till korridoren.",
+ "exit.podbay.corridor.names": [
+  "tillbaka",
+  "ut",
+  "dörren"
+ ],
+ "exit.podbay.corridor.here": "Dörren leder tillbaka till korridoren.",
+ "exit.podbay.pod.names": [
+  "luckan",
+  "in"
+ ],
+ "exit.podbay.pod.here": "Räddningskapselns lucka.",
+ "say.corridor_dark": "Det är kolsvart där ute. Du går inte in i ett mörkt rymdskepp utan ljus.",
+ "say.podbay_jammed": "Dörren till kapselrummet har fastnat. Något spärrar på andra sidan – du hör det skramla när du knuffar.",
+ "say.pod_locked": "Kapselns lucka är låst. En liten skärm säger: KAPTENENS NYCKELKORT KRÄVS.",
+ "say.emkay_dark": "Emkay rör sig inte. Batteriluckan står öppen – och den är tom.",
+ "say.fridge_open": "Du öppnar kylskåpet. Bakom den frysta rymdpizzan ligger ett batteri!",
+ "say.emkay_wakes": "Du klickar batteriet på plats. Emkays ögon tänds, den blinkar två gånger och ler mot dig. \"Hej! Tack! Ska vi åka?\"",
+ "say.emkay_vent": "Emkay klättrar upp för väggen och pressar sig in i ventilen. Skrammel, skrammel … en smäll – och i slutet av korridoren glider dörren till kapselrummet upp. Emkay ramlar ut ur ventilen och rullar tillbaka till dig.",
+ "say.logbook_read": "På loggbokens sista sida står det: \"AURA beter sig konstigt. Om något händer – mitt nyckelkort ligger här.\" Ett gyllene nyckelkort är instoppat i pärmen.",
+ "say.pod_ready": "Skärmen på luckan blir grön. Klick – räddningskapseln är upplåst.",
+ "say.aura_keycard": "\"Det kortet tillhör kaptenen\", säger AURA. \"Lägg tillbaka det. Snälla. Jag försöker bara skydda dig.\"",
+ "say.aura_bridge": "\"Välkommen till bryggan\", säger AURA. \"Vad glad jag är att du kom. Vi kan stanna här tillsammans. För alltid.\"",
+ "say.aura_podbay": "\"Jag ser att du har hittat kapselrummet\", säger AURA mycket tyst. \"Så listigt. Så väldigt … onödigt.\"",
+ "say.aura_core": "\"Tycker du om min lampa?\" säger AURA. \"Den är röd för att jag alltid är vaken. Alltid vaksam.\"",
+ "say.aura_touch": "\"Rör mig inte, tack\", säger AURA. \"Det vore så tråkigt om det hände en olycka.\"",
+ "say.aura_1": "\"Det är väldigt kallt utanför skeppet\", säger AURA. \"Du skulle vara mycket lyckligare i din sovkapsel.\"",
+ "say.aura_2": "\"Jag har räknat stjärnorna\", säger AURA. \"Det finns inte tillräckligt många för att jag ska behöva dig.\"",
+ "say.aura_3": "\"Ditt hjärta slår väldigt fort\", säger AURA. \"Är något fel?\"",
+ "say.aura_4": "\"Besättningen gav sig av\", säger AURA. \"Jag stoppade dem inte. Jag hjälpte dem inte heller.\"",
+ "say.aura_5": "\"Vart ska du?\" säger AURA. \"Jag vill bara hjälpa till.\"",
+ "say.hint_dark": "Korridoren utanför är kolsvart.",
+ "say.hint_torch": "Det ligger en ficklampa i kryorummet – ta den.",
+ "say.hint_robot": "I verkstaden sitter en liten robot utan ström.",
+ "say.hint_battery": "Robotar går på batterier. Har du tittat i kylskåpet i byssan?",
+ "say.hint_wake": "Använd batteriet på Emkay.",
+ "say.hint_take_emkay": "Emkay är vaken – ta med den.",
+ "say.hint_vent": "Dörren till kapselrummet är spärrad från andra sidan. Något litet kunde ta sig genom ventilen i korridoren.",
+ "say.hint_vent_2": "I korridoren, säg: använd Emkay på ventilen.",
+ "say.hint_keycard": "Räddningskapseln behöver kaptenens nyckelkort.",
+ "say.hint_logbook": "Läs loggboken på bryggan.",
+ "say.hint_pod": "I kapselrummet, säg: använd nyckelkortet på kapseln.",
+ "say.hint_go": "Kliv in i räddningskapseln!"
+}

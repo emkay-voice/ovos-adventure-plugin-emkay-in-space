@@ -1,0 +1,291 @@
+{
+ "format": 1,
+ "id": "emkay-in-space",
+ "start": "cryo",
+ "win": "pod",
+ "music": {
+  "style": "blues",
+  "tempo": 58,
+  "parts": [
+   "bass",
+   "piano",
+   "strings"
+  ],
+  "volume": 0.22
+ },
+ "win_music": {
+  "style": "disco",
+  "volume": 0.35
+ },
+ "voices": {
+  "aura": {
+   "picture": "aura_on",
+   "off": "aura_off",
+   "at": [
+    698,
+    24,
+    76
+   ],
+   "rooms": [
+    "cryo",
+    "corridor",
+    "galley",
+    "workshop",
+    "bridge",
+    "podbay"
+   ],
+   "chatter": [
+    "aura_1",
+    "aura_2",
+    "aura_3",
+    "aura_4",
+    "aura_5"
+   ],
+   "every": 4
+  }
+ },
+ "rooms": {
+  "cryo": {
+   "exits": {
+    "corridor": {}
+   }
+  },
+  "corridor": {
+   "dark": true,
+   "dark_say": "corridor_dark",
+   "exits": {
+    "cryo": {},
+    "galley": {},
+    "workshop": {},
+    "bridge": {},
+    "podbay": {
+     "locked": "podbay_open",
+     "locked_say": "podbay_jammed"
+    }
+   }
+  },
+  "galley": {
+   "exits": {
+    "corridor": {}
+   }
+  },
+  "workshop": {
+   "exits": {
+    "corridor": {}
+   }
+  },
+  "bridge": {
+   "exits": {
+    "corridor": {}
+   }
+  },
+  "podbay": {
+   "exits": {
+    "corridor": {},
+    "pod": {
+     "locked": "pod_ready",
+     "locked_say": "pod_locked"
+    }
+   }
+  },
+  "pod": {
+   "exits": {}
+  }
+ },
+ "items": {
+  "torch": {
+   "in": "cryo",
+   "take": true,
+   "light": true,
+   "at": [
+    520,
+    360,
+    90
+   ]
+  },
+  "pods": {
+   "in": "cryo",
+   "at": [
+    80,
+    150,
+    260
+   ]
+  },
+  "fridge": {
+   "in": "galley",
+   "at": [
+    70,
+    130,
+    280
+   ]
+  },
+  "battery": {
+   "in": "galley",
+   "hidden": true,
+   "take": true,
+   "at": [
+    420,
+    360,
+    80
+   ]
+  },
+  "emkay": {
+   "in": "workshop",
+   "take": "emkay_awake",
+   "stuck": "emkay_dark",
+   "at": [
+    330,
+    250,
+    160
+   ]
+  },
+  "vent": {
+   "in": "corridor",
+   "at": [
+    560,
+    60,
+    120
+   ]
+  },
+  "logbook": {
+   "in": "bridge",
+   "at": [
+    150,
+    330,
+    110
+   ]
+  },
+  "keycard": {
+   "in": "bridge",
+   "hidden": true,
+   "take": true,
+   "at": [
+    300,
+    370,
+    70
+   ]
+  },
+  "core": {
+   "in": "bridge",
+   "at": [
+    560,
+    170,
+    180
+   ]
+  }
+ },
+ "actions": [
+  {
+   "look": "fridge",
+   "unless": "battery_seen",
+   "set": "battery_seen",
+   "show": "battery",
+   "say": "fridge_open"
+  },
+  {
+   "use": "battery",
+   "on": "emkay",
+   "set": "emkay_awake",
+   "remove": "battery",
+   "say": "emkay_wakes"
+  },
+  {
+   "use": "emkay",
+   "on": "vent",
+   "unless": "podbay_open",
+   "set": "podbay_open",
+   "say": "emkay_vent"
+  },
+  {
+   "look": "logbook",
+   "unless": "keycard_seen",
+   "set": "keycard_seen",
+   "show": "keycard",
+   "say": "logbook_read"
+  },
+  {
+   "take": "keycard",
+   "voice": "aura",
+   "say": "aura_keycard"
+  },
+  {
+   "use": "keycard",
+   "on": "podbay.pod",
+   "set": "pod_ready",
+   "say": "pod_ready"
+  },
+  {
+   "go": "bridge",
+   "unless": "met_aura",
+   "set": "met_aura",
+   "voice": "aura",
+   "say": "aura_bridge"
+  },
+  {
+   "go": "podbay",
+   "unless": "in_podbay",
+   "set": "in_podbay",
+   "voice": "aura",
+   "say": "aura_podbay"
+  },
+  {
+   "look": "core",
+   "voice": "aura",
+   "say": "aura_core"
+  },
+  {
+   "use": "*",
+   "on": "core",
+   "voice": "aura",
+   "say": "aura_touch"
+  }
+ ],
+ "hints": [
+  {
+   "unless": "has:torch",
+   "say": [
+    "hint_dark",
+    "hint_torch"
+   ]
+  },
+  {
+   "unless": "emkay_awake",
+   "say": [
+    "hint_robot",
+    "hint_battery",
+    "hint_wake"
+   ]
+  },
+  {
+   "unless": "has:emkay",
+   "say": [
+    "hint_take_emkay"
+   ]
+  },
+  {
+   "unless": "podbay_open",
+   "say": [
+    "hint_vent",
+    "hint_vent_2"
+   ]
+  },
+  {
+   "unless": "has:keycard",
+   "say": [
+    "hint_keycard",
+    "hint_logbook"
+   ]
+  },
+  {
+   "unless": "pod_ready",
+   "say": [
+    "hint_pod"
+   ]
+  },
+  {
+   "say": [
+    "hint_go"
+   ]
+  }
+ ]
+}

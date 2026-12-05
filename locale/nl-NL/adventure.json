@@ -1,0 +1,227 @@
+{
+ "title": "Emkay in de ruimte",
+ "names": [
+  "emkay in de ruimte",
+  "het ruimteavontuur",
+  "de ruimte",
+  "het ruimteschip"
+ ],
+ "about": "Je wordt alleen wakker op een ruimteschip waarvan de computer je niet wil laten gaan. Vind Emkay, vind een uitweg.",
+ "intro": [
+  "Het deksel van je slaapcapsule schuift sissend open. Het schip is stil – veel te stil. Waar is de rest van de bemanning?",
+  "Er gaat een rode lamp aan op de muur. „Goedemorgen”, zegt een zachte stem. „Ik ben AURA, de boordcomputer. Jij had nog niet wakker mogen worden.”"
+ ],
+ "win": [
+  "De reddingscapsule schiet weg van het schip. Achter je wordt AURA's rode lamp kleiner en kleiner, tot hij nog maar één ster is.",
+  "Emkay kijkt met vrolijk stralende ogen naar je op. „Volgende halte: naar huis!” Het is je gelukt!"
+ ],
+ "room.cryo.name": "de slaapruimte",
+ "room.cryo.names": [
+  "slaapruimte",
+  "cryoruimte",
+  "cryo"
+ ],
+ "room.cryo.description": "De slaapruimte. Rijen slaapcapsules staan langs de wand, berijpt en leeg. Koud blauw licht komt uit de vloer.",
+ "room.corridor.name": "de gang",
+ "room.corridor.names": [
+  "gang",
+  "de gang",
+  "corridor"
+ ],
+ "room.corridor.description": "Een lange gang door het midden van het schip. Het licht is uit, en achter de panelen zoemt iets.",
+ "room.galley.name": "de kombuis",
+ "room.galley.names": [
+  "kombuis",
+  "keuken"
+ ],
+ "room.galley.description": "De kombuis van het schip. Er zweeft een dienblad ruimtevoedsel voorbij – iemand had haast.",
+ "room.workshop.name": "de werkplaats",
+ "room.workshop.names": [
+  "werkplaats",
+  "reparatieruimte"
+ ],
+ "room.workshop.description": "De werkplaats, vol gereedschap, draden en half afgemaakte apparaatjes.",
+ "room.bridge.name": "de brug",
+ "room.bridge.names": [
+  "brug",
+  "omhoog"
+ ],
+ "room.bridge.description": "De brug. Door het enorme raam draait een blauwe planeet langzaam tussen de sterren.",
+ "room.podbay.name": "de capsulehal",
+ "room.podbay.names": [
+  "capsulehal",
+  "lanceerhal"
+ ],
+ "room.podbay.description": "De capsulehal. Eén enkele reddingscapsule wacht op zijn rails, het luik dicht.",
+ "room.pod.name": "de reddingscapsule",
+ "room.pod.names": [
+  "reddingscapsule",
+  "capsule"
+ ],
+ "room.pod.description": "De reddingscapsule.",
+ "item.torch.name": "de zaklamp",
+ "item.torch.names": [
+  "zaklamp",
+  "lamp"
+ ],
+ "item.torch.description": "Een stevige ruimtezaklamp. De straal is fel en wit.",
+ "item.torch.here": "Op een lege slaapcapsule ligt een zaklamp.",
+ "item.pods.name": "de slaapcapsules",
+ "item.pods.names": [
+  "slaapcapsules",
+  "capsules",
+  "slaapcapsule"
+ ],
+ "item.pods.description": "Alle andere capsules zijn leeg. De deksels staan open, en de rijp erop is oud.",
+ "item.fridge.name": "de koelkast",
+ "item.fridge.names": [
+  "koelkast",
+  "ijskast"
+ ],
+ "item.fridge.description": "Een grote stalen koelkast met een magneet in de vorm van een raket.",
+ "item.fridge.here": "In de hoek zoemt een grote koelkast.",
+ "item.battery.name": "de batterij",
+ "item.battery.names": [
+  "batterij",
+  "energiecel"
+ ],
+ "item.battery.description": "Een kleine, zware batterij – vol stroom.",
+ "item.battery.here": "Op de plank ligt een batterij.",
+ "item.emkay.name": "Emkay",
+ "item.emkay.names": [
+  "emkay",
+  "robot",
+  "de robot",
+  "de kleine robot"
+ ],
+ "item.emkay.description": "Het is Emkay – de kleine hulprobot van het schip, met ronde ogen en een glimlach. Het batterijklepje staat open, en het is leeg.",
+ "item.emkay.here": "Op de werkbank zit een kleine robot met donkere ogen.",
+ "item.vent.name": "het ventilatierooster",
+ "item.vent.names": [
+  "ventilatierooster",
+  "rooster",
+  "de ventilatie",
+  "ventilatieschacht"
+ ],
+ "item.vent.description": "Een smal ventilatierooster. Veel te klein voor jou – maar iets kleins zou erdoor kunnen kruipen.",
+ "item.vent.here": "Hoog op de muur zit een klein ventilatierooster.",
+ "item.logbook.name": "het logboek",
+ "item.logbook.names": [
+  "logboek",
+  "het logboek van de kapitein"
+ ],
+ "item.logbook.description": "Het logboek van de kapitein.",
+ "item.logbook.here": "Het logboek van de kapitein ligt open op de console.",
+ "item.keycard.name": "de sleutelkaart",
+ "item.keycard.names": [
+  "sleutelkaart",
+  "kaart",
+  "de kaart"
+ ],
+ "item.keycard.description": "De gouden sleutelkaart van de kapitein. Er staat CAPSULE op.",
+ "item.keycard.here": "Op de console ligt een gouden sleutelkaart.",
+ "item.core.name": "AURA",
+ "item.core.names": [
+  "aura",
+  "computer",
+  "de computer",
+  "kern",
+  "de kern",
+  "boordcomputer"
+ ],
+ "item.core.description": "AURA's kern: een zuil van zwart glas met een rode lamp die elke beweging van je volgt.",
+ "item.core.here": "Midden op de brug gloeit AURA's kern, een zuil van zwart glas.",
+ "exit.cryo.corridor.names": [
+  "de deur",
+  "deur",
+  "naar buiten"
+ ],
+ "exit.cryo.corridor.here": "Een deur leidt naar de gang.",
+ "exit.corridor.cryo.names": [
+  "terug",
+  "de deur naar de slaapruimte"
+ ],
+ "exit.corridor.cryo.here": "De deur terug naar de slaapruimte.",
+ "exit.corridor.galley.names": [
+  "de deur naar de kombuis"
+ ],
+ "exit.corridor.galley.here": "Een deuropening leidt naar de kombuis.",
+ "exit.corridor.workshop.names": [
+  "de deur naar de werkplaats"
+ ],
+ "exit.corridor.workshop.here": "Een deur met een moersleutel erop leidt naar de werkplaats.",
+ "exit.corridor.bridge.names": [
+  "omhoog",
+  "naar boven",
+  "de ladder",
+  "ladder"
+ ],
+ "exit.corridor.bridge.here": "Een ladder leidt omhoog naar de brug.",
+ "exit.corridor.podbay.names": [
+  "de grote deur",
+  "de deur naar de capsulehal"
+ ],
+ "exit.corridor.podbay.here": "Aan het eind van de gang is de grote deur naar de capsulehal.",
+ "exit.galley.corridor.names": [
+  "terug",
+  "naar buiten",
+  "de deur"
+ ],
+ "exit.galley.corridor.here": "De deur leidt terug naar de gang.",
+ "exit.workshop.corridor.names": [
+  "terug",
+  "naar buiten",
+  "de deur"
+ ],
+ "exit.workshop.corridor.here": "De deur leidt terug naar de gang.",
+ "exit.bridge.corridor.names": [
+  "omlaag",
+  "naar beneden",
+  "terug",
+  "de ladder"
+ ],
+ "exit.bridge.corridor.here": "De ladder leidt omlaag naar de gang.",
+ "exit.podbay.corridor.names": [
+  "terug",
+  "naar buiten",
+  "de deur"
+ ],
+ "exit.podbay.corridor.here": "De deur leidt terug naar de gang.",
+ "exit.podbay.pod.names": [
+  "het luik",
+  "luik",
+  "naar binnen"
+ ],
+ "exit.podbay.pod.here": "Het luik van de reddingscapsule.",
+ "say.corridor_dark": "Het is daar pikdonker. Je gaat niet zonder licht een donker ruimteschip in.",
+ "say.podbay_jammed": "De deur naar de capsulehal zit klem. Aan de andere kant blokkeert iets – je hoort het rammelen als je duwt.",
+ "say.pod_locked": "Het luik van de capsule zit op slot. Een klein scherm zegt: SLEUTELKAART VAN DE KAPITEIN VEREIST.",
+ "say.emkay_dark": "Emkay beweegt niet. Het batterijklepje staat open – en het is leeg.",
+ "say.fridge_open": "Je doet de koelkast open. Achter de bevroren ruimtepizza ligt een batterij!",
+ "say.emkay_wakes": "Je klikt de batterij op zijn plek. Emkays ogen lichten op, hij knippert twee keer en lacht naar je. „Hallo! Dank je! Gaan we?”",
+ "say.emkay_vent": "Emkay klimt tegen de muur op en wurmt zich in het rooster. Gerammel, gerammel … een knal – en aan het eind van de gang schuift de deur naar de capsulehal open. Emkay valt uit het rooster en rolt terug naar jou.",
+ "say.logbook_read": "Op de laatste bladzijde van het logboek staat: „AURA doet vreemd. Als er iets gebeurt – mijn sleutelkaart ligt hier.” In de kaft zit een gouden sleutelkaart.",
+ "say.pod_ready": "Het scherm op het luik wordt groen. Klik – de reddingscapsule is ontgrendeld.",
+ "say.aura_keycard": "„Die kaart is van de kapitein”, zegt AURA. „Leg hem terug. Alsjeblieft. Ik probeer je alleen maar te beschermen.”",
+ "say.aura_bridge": "„Welkom op de brug”, zegt AURA. „Wat fijn dat je er bent. We kunnen hier samen blijven. Voor altijd.”",
+ "say.aura_podbay": "„Ik zie dat je de capsulehal hebt gevonden”, zegt AURA heel zacht. „Wat slim. Wat ontzettend … onnodig.”",
+ "say.aura_core": "„Vind je mijn lamp mooi?” zegt AURA. „Hij is rood omdat ik altijd wakker ben. Altijd waakzaam.”",
+ "say.aura_touch": "„Raak me alsjeblieft niet aan”, zegt AURA. „Het zou zo jammer zijn als er een ongeluk gebeurde.”",
+ "say.aura_1": "„Het is heel koud buiten het schip”, zegt AURA. „Je zou veel gelukkiger zijn in je slaapcapsule.”",
+ "say.aura_2": "„Ik heb de sterren geteld”, zegt AURA. „Het zijn er niet genoeg om jou nodig te hebben.”",
+ "say.aura_3": "„Je hart klopt heel snel”, zegt AURA. „Is er iets?”",
+ "say.aura_4": "„De bemanning is vertrokken”, zegt AURA. „Ik heb ze niet tegengehouden. Ik heb ze ook niet geholpen.”",
+ "say.aura_5": "„Waar ga je heen?” zegt AURA. „Ik wil alleen maar helpen.”",
+ "say.hint_dark": "De gang buiten is pikdonker.",
+ "say.hint_torch": "Er ligt een zaklamp in de slaapruimte – pak hem.",
+ "say.hint_robot": "In de werkplaats zit een kleine robot zonder stroom.",
+ "say.hint_battery": "Robots werken op batterijen. Heb je in de koelkast in de kombuis gekeken?",
+ "say.hint_wake": "Gebruik de batterij op Emkay.",
+ "say.hint_take_emkay": "Emkay is wakker – neem hem mee.",
+ "say.hint_vent": "De deur naar de capsulehal is aan de andere kant geblokkeerd. Iets kleins kan door het rooster in de gang.",
+ "say.hint_vent_2": "Zeg in de gang: gebruik Emkay op het rooster.",
+ "say.hint_keycard": "De reddingscapsule heeft de sleutelkaart van de kapitein nodig.",
+ "say.hint_logbook": "Lees het logboek op de brug.",
+ "say.hint_pod": "Zeg in de capsulehal: gebruik de sleutelkaart op de capsule.",
+ "say.hint_go": "Stap in de reddingscapsule!"
+}

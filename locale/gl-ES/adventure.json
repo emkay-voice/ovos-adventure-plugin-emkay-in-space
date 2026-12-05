@@ -1,0 +1,227 @@
+{
+ "title": "Emkay no espazo",
+ "names": [
+  "emkay no espazo",
+  "a aventura espacial",
+  "o espazo",
+  "a nave"
+ ],
+ "about": "Espertas só nunha nave espacial cuxo ordenador non te quere deixar marchar. Atopa a Emkay, atopa unha saída.",
+ "intro": [
+  "A tapa da túa cápsula de sono ábrese cun asubío. A nave está en silencio, demasiado en silencio. Onde está o resto da tripulación?",
+  "Unha lámpada vermella acéndese na parede. «Bos días», di unha voz suave. «Son AURA, o ordenador de a bordo. Aínda non debías espertar.»"
+ ],
+ "win": [
+  "A cápsula de escape afástase da nave. Detrás de ti, a lámpada vermella de AURA faise cada vez máis pequena, ata ser só unha estrela máis.",
+  "Emkay mírate cos ollos brillantes de alegría. «Próxima parada: a casa!» Conseguíchelo!"
+ ],
+ "room.cryo.name": "a sala crioxénica",
+ "room.cryo.names": [
+  "sala crioxénica",
+  "a sala de sono",
+  "crio"
+ ],
+ "room.cryo.description": "A sala crioxénica. Filas de cápsulas de sono xunto á parede, xeadas e baleiras. Unha luz azul e fría sae do chan.",
+ "room.corridor.name": "o corredor",
+ "room.corridor.names": [
+  "corredor",
+  "o corredor"
+ ],
+ "room.corridor.description": "Un longo corredor polo medio da nave. As luces están apagadas e algo zoa detrás dos paneis.",
+ "room.galley.name": "a cociña",
+ "room.galley.names": [
+  "cociña",
+  "a cociña"
+ ],
+ "room.galley.description": "A cociña da nave. Unha bandexa de comida espacial pasa flotando: alguén marchou con présa.",
+ "room.workshop.name": "o taller",
+ "room.workshop.names": [
+  "taller",
+  "o taller"
+ ],
+ "room.workshop.description": "O taller, cheo de ferramentas, cables e trebellos a medio facer.",
+ "room.bridge.name": "a ponte",
+ "room.bridge.names": [
+  "ponte",
+  "a ponte",
+  "arriba"
+ ],
+ "room.bridge.description": "A ponte. Pola enorme fiestra, un planeta azul xira amodo entre as estrelas.",
+ "room.podbay.name": "a sala de cápsulas",
+ "room.podbay.names": [
+  "sala de cápsulas",
+  "a sala de lanzamento"
+ ],
+ "room.podbay.description": "A sala de cápsulas. Unha soa cápsula de escape agarda sobre os carrís, coa escotilla pechada.",
+ "room.pod.name": "a cápsula de escape",
+ "room.pod.names": [
+  "cápsula de escape",
+  "cápsula",
+  "a cápsula"
+ ],
+ "room.pod.description": "A cápsula de escape.",
+ "item.torch.name": "a lanterna",
+ "item.torch.names": [
+  "lanterna",
+  "a lanterna"
+ ],
+ "item.torch.description": "Unha lanterna espacial resistente. O feixe é forte e branco.",
+ "item.torch.here": "Hai unha lanterna enriba dunha cápsula baleira.",
+ "item.pods.name": "as cápsulas de sono",
+ "item.pods.names": [
+  "cápsulas de sono",
+  "as cápsulas",
+  "cápsula de sono"
+ ],
+ "item.pods.description": "Todas as demais cápsulas están baleiras. As tapas están abertas e a xeada é vella.",
+ "item.fridge.name": "a neveira",
+ "item.fridge.names": [
+  "neveira",
+  "a neveira",
+  "frigorífico"
+ ],
+ "item.fridge.description": "Unha gran neveira de aceiro cun imán en forma de foguete.",
+ "item.fridge.here": "Unha neveira grande zoa no recanto.",
+ "item.battery.name": "a batería",
+ "item.battery.names": [
+  "batería",
+  "a batería",
+  "pila"
+ ],
+ "item.battery.description": "Unha batería pequena e pesada, chea de enerxía.",
+ "item.battery.here": "Hai unha batería no andel.",
+ "item.emkay.name": "Emkay",
+ "item.emkay.names": [
+  "emkay",
+  "robot",
+  "o robot",
+  "o robotiño"
+ ],
+ "item.emkay.description": "É Emkay, o pequeno robot axudante da nave, con ollos redondos e un sorriso. A tapa da batería está aberta, e baleira.",
+ "item.emkay.here": "Un robot pequeno está sentado no banco de traballo, cos ollos apagados.",
+ "item.vent.name": "a reixa",
+ "item.vent.names": [
+  "reixa",
+  "a reixa",
+  "a ventilación"
+ ],
+ "item.vent.description": "Unha reixa de ventilación estreita. Pequena de máis para ti, pero algo pequeno podería colarse.",
+ "item.vent.here": "No alto da parede hai unha pequena reixa de ventilación.",
+ "item.logbook.name": "o caderno de bitácora",
+ "item.logbook.names": [
+  "caderno de bitácora",
+  "bitácora",
+  "a bitácora",
+  "o caderno"
+ ],
+ "item.logbook.description": "A bitácora do capitán.",
+ "item.logbook.here": "A bitácora do capitán está aberta sobre a consola.",
+ "item.keycard.name": "a tarxeta",
+ "item.keycard.names": [
+  "tarxeta",
+  "a tarxeta"
+ ],
+ "item.keycard.description": "A tarxeta dourada do capitán. Leva escrito CÁPSULA.",
+ "item.keycard.here": "Hai unha tarxeta dourada sobre a consola.",
+ "item.core.name": "AURA",
+ "item.core.names": [
+  "aura",
+  "o ordenador",
+  "ordenador",
+  "o núcleo",
+  "núcleo"
+ ],
+ "item.core.description": "O núcleo de AURA: unha columna de vidro negro cunha lámpada vermella que vixía cada movemento teu.",
+ "item.core.here": "No medio da ponte brilla o núcleo de AURA, unha columna de vidro negro.",
+ "exit.cryo.corridor.names": [
+  "a porta",
+  "porta",
+  "fóra"
+ ],
+ "exit.cryo.corridor.here": "Unha porta dá ao corredor.",
+ "exit.corridor.cryo.names": [
+  "atrás",
+  "a porta da sala crioxénica"
+ ],
+ "exit.corridor.cryo.here": "A porta de volta á sala crioxénica.",
+ "exit.corridor.galley.names": [
+  "a porta da cociña"
+ ],
+ "exit.corridor.galley.here": "Unha abertura dá á cociña.",
+ "exit.corridor.workshop.names": [
+  "a porta do taller"
+ ],
+ "exit.corridor.workshop.here": "Unha porta cunha chave inglesa debuxada leva ao taller.",
+ "exit.corridor.bridge.names": [
+  "arriba",
+  "a escaleira",
+  "escaleira"
+ ],
+ "exit.corridor.bridge.here": "Unha escaleira sobe á ponte.",
+ "exit.corridor.podbay.names": [
+  "a porta grande",
+  "a porta das cápsulas"
+ ],
+ "exit.corridor.podbay.here": "Ao final do corredor está a gran porta da sala de cápsulas.",
+ "exit.galley.corridor.names": [
+  "atrás",
+  "fóra",
+  "a porta"
+ ],
+ "exit.galley.corridor.here": "A porta volve ao corredor.",
+ "exit.workshop.corridor.names": [
+  "atrás",
+  "fóra",
+  "a porta"
+ ],
+ "exit.workshop.corridor.here": "A porta volve ao corredor.",
+ "exit.bridge.corridor.names": [
+  "abaixo",
+  "atrás",
+  "a escaleira"
+ ],
+ "exit.bridge.corridor.here": "A escaleira baixa ao corredor.",
+ "exit.podbay.corridor.names": [
+  "atrás",
+  "fóra",
+  "a porta"
+ ],
+ "exit.podbay.corridor.here": "A porta volve ao corredor.",
+ "exit.podbay.pod.names": [
+  "a escotilla",
+  "escotilla",
+  "dentro"
+ ],
+ "exit.podbay.pod.here": "A escotilla da cápsula de escape.",
+ "say.corridor_dark": "Aí fóra está escuro coma a boca do lobo. Non vas entrar nunha nave ás escuras sen luz.",
+ "say.podbay_jammed": "A porta da sala de cápsulas está atascada. Algo a bloquea polo outro lado: oes o ruído cando empuxas.",
+ "say.pod_locked": "A escotilla da cápsula está pechada. Unha pantalliña di: PRECÍSASE A TARXETA DO CAPITÁN.",
+ "say.emkay_dark": "Emkay non se move. A tapa da batería está aberta, e baleira.",
+ "say.fridge_open": "Abres a neveira. Detrás da pizza espacial conxelada hai unha batería!",
+ "say.emkay_wakes": "Encaixas a batería. Os ollos de Emkay acéndense, pestanexa dúas veces e sorríche. «Ola! Grazas! Marchamos?»",
+ "say.emkay_vent": "Emkay rubeu pola parede e métese na reixa. Clec, clec… un golpe, e ao final do corredor ábrese a porta da sala de cápsulas. Emkay cae da reixa e volve rodando cara a ti.",
+ "say.logbook_read": "Na última páxina da bitácora pon: «AURA compórtase de xeito estraño. Se pasa algo, a miña tarxeta está aquí.» Dentro da tapa hai unha tarxeta dourada.",
+ "say.pod_ready": "A pantalla da escotilla ponse verde. Clic: a cápsula de escape está desbloqueada.",
+ "say.aura_keycard": "«Esa tarxeta é do capitán», di AURA. «Devólvea. Por favor. Só intento protexerte.»",
+ "say.aura_bridge": "«Benvido á ponte», di AURA. «Que ledicia que viñeses. Podemos quedar aquí xuntos. Para sempre.»",
+ "say.aura_podbay": "«Vexo que atopaches a sala de cápsulas», di AURA moi baixiño. «Que listo. Que… innecesario.»",
+ "say.aura_core": "«Gústache a miña lámpada?», di AURA. «É vermella porque sempre estou esperta. Sempre vixiando.»",
+ "say.aura_touch": "«Non me toques, por favor», di AURA. «Sería unha mágoa que houbese un accidente.»",
+ "say.aura_1": "«Fóra da nave fai moito frío», di AURA. «Serías moito máis feliz na túa cápsula de sono.»",
+ "say.aura_2": "«Contei as estrelas», di AURA. «Non hai abondas para que te precise.»",
+ "say.aura_3": "«O teu corazón bate moi rápido», di AURA. «Pasa algo?»",
+ "say.aura_4": "«A tripulación marchou», di AURA. «Non a detiven. Tampouco a axudei.»",
+ "say.aura_5": "«Onde vas?», di AURA. «Só quero axudar.»",
+ "say.hint_dark": "O corredor está completamente ás escuras.",
+ "say.hint_torch": "Hai unha lanterna na sala crioxénica: cóllea.",
+ "say.hint_robot": "No taller hai un robot pequeno sen enerxía.",
+ "say.hint_battery": "Os robots funcionan con baterías. Miraches na neveira da cociña?",
+ "say.hint_wake": "Usa a batería en Emkay.",
+ "say.hint_take_emkay": "Emkay está esperto: lévao contigo.",
+ "say.hint_vent": "A porta da sala de cápsulas está bloqueada polo outro lado. Algo pequeno podería pasar pola reixa do corredor.",
+ "say.hint_vent_2": "No corredor, di: usa a Emkay na reixa.",
+ "say.hint_keycard": "A cápsula precisa a tarxeta do capitán.",
+ "say.hint_logbook": "Le a bitácora da ponte.",
+ "say.hint_pod": "Na sala de cápsulas, di: usa a tarxeta na cápsula.",
+ "say.hint_go": "Sube á cápsula de escape!"
+}

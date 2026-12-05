@@ -1,0 +1,239 @@
+{
+ "title": "Emkay in space",
+ "names": [
+  "emkay in space",
+  "the space adventure",
+  "space",
+  "the spaceship"
+ ],
+ "about": "You wake up alone on a spaceship whose computer does not want you to leave. Find Emkay, find a way out.",
+ "intro": [
+  "The lid of your sleep pod slides open with a hiss. The ship is silent – far too silent. Where is the rest of the crew?",
+  "A red lamp lights up on the wall. \"Good morning,\" says a soft voice. \"I am AURA, the ship's computer. You were not supposed to wake up yet.\""
+ ],
+ "win": [
+  "The escape pod shoots away from the ship. Behind you AURA's red lamp grows smaller and smaller, until it is just one more star.",
+  "Emkay looks up at you, its eyes glowing happily. \"Next stop: home!\" You did it!"
+ ],
+ "room.cryo.name": "the cryo bay",
+ "room.cryo.names": [
+  "cryo bay",
+  "the sleep room",
+  "cryo"
+ ],
+ "room.cryo.description": "The cryo bay. Rows of sleep pods stand along the wall, frosted and empty. Cold blue light comes from the floor.",
+ "room.corridor.name": "the corridor",
+ "room.corridor.names": [
+  "corridor",
+  "the hall"
+ ],
+ "room.corridor.description": "A long corridor through the middle of the ship. The lights are out, and something hums behind the panels.",
+ "room.galley.name": "the galley",
+ "room.galley.names": [
+  "galley",
+  "the kitchen",
+  "kitchen"
+ ],
+ "room.galley.description": "The ship's galley. A tray of space food floats past – somebody left in a hurry.",
+ "room.workshop.name": "the workshop",
+ "room.workshop.names": [
+  "workshop",
+  "the repair room"
+ ],
+ "room.workshop.description": "The workshop, full of tools, wires and half-finished gadgets.",
+ "room.bridge.name": "the bridge",
+ "room.bridge.names": [
+  "bridge",
+  "up"
+ ],
+ "room.bridge.description": "The bridge. Through the huge window, a blue planet turns slowly among the stars.",
+ "room.podbay.name": "the pod bay",
+ "room.podbay.names": [
+  "pod bay",
+  "the launch bay",
+  "the escape pod bay"
+ ],
+ "room.podbay.description": "The pod bay. A single escape pod waits on its rails, its hatch shut.",
+ "room.pod.name": "the escape pod",
+ "room.pod.names": [
+  "escape pod",
+  "pod",
+  "the pod"
+ ],
+ "room.pod.description": "The escape pod.",
+ "item.torch.name": "the torch",
+ "item.torch.names": [
+  "torch",
+  "flashlight",
+  "the flashlight",
+  "lamp",
+  "the lamp"
+ ],
+ "item.torch.description": "A sturdy space torch. Its beam is bright and white.",
+ "item.torch.here": "A torch lies on top of an empty sleep pod.",
+ "item.pods.name": "the sleep pods",
+ "item.pods.names": [
+  "sleep pods",
+  "pods",
+  "the pods",
+  "sleep pod"
+ ],
+ "item.pods.description": "All the other pods are empty. Their lids are open, and the frost on them is old.",
+ "item.fridge.name": "the fridge",
+ "item.fridge.names": [
+  "fridge",
+  "the refrigerator",
+  "refrigerator"
+ ],
+ "item.fridge.description": "A big steel fridge with a magnet shaped like a rocket.",
+ "item.fridge.here": "A big fridge hums in the corner.",
+ "item.battery.name": "the battery",
+ "item.battery.names": [
+  "battery",
+  "the power cell",
+  "power cell"
+ ],
+ "item.battery.description": "A small, heavy battery – full of power.",
+ "item.battery.here": "A battery lies on the shelf.",
+ "item.emkay.name": "Emkay",
+ "item.emkay.names": [
+  "emkay",
+  "the robot",
+  "robot",
+  "the little robot",
+  "emkay the robot"
+ ],
+ "item.emkay.description": "It's Emkay – the ship's little helper robot, with round eyes and a smile. Its battery hatch is open, and it is empty.",
+ "item.emkay.here": "A little robot sits on the workbench, its eyes dark.",
+ "item.vent.name": "the vent",
+ "item.vent.names": [
+  "vent",
+  "the air vent",
+  "air vent",
+  "the grille"
+ ],
+ "item.vent.description": "A narrow air vent. Much too small for you – but something small could crawl through.",
+ "item.vent.here": "High up on the wall there is a small air vent.",
+ "item.logbook.name": "the logbook",
+ "item.logbook.names": [
+  "logbook",
+  "the log",
+  "the captain's logbook",
+  "log book"
+ ],
+ "item.logbook.description": "The captain's logbook.",
+ "item.logbook.here": "The captain's logbook lies open on the console.",
+ "item.keycard.name": "the keycard",
+ "item.keycard.names": [
+  "keycard",
+  "the captain's keycard",
+  "card",
+  "the card"
+ ],
+ "item.keycard.description": "The captain's golden keycard. The word POD is printed on it.",
+ "item.keycard.here": "A golden keycard lies on the console.",
+ "item.core.name": "AURA",
+ "item.core.names": [
+  "aura",
+  "the computer",
+  "computer",
+  "the core",
+  "core",
+  "the ship's computer"
+ ],
+ "item.core.description": "AURA's core: a pillar of black glass, with a red lamp that watches every move you make.",
+ "item.core.here": "In the middle of the bridge glows AURA's core, a pillar of black glass.",
+ "exit.cryo.corridor.names": [
+  "the door",
+  "door",
+  "out"
+ ],
+ "exit.cryo.corridor.here": "A door leads out to the corridor.",
+ "exit.corridor.cryo.names": [
+  "back",
+  "the cryo bay door"
+ ],
+ "exit.corridor.cryo.here": "The door back to the cryo bay.",
+ "exit.corridor.galley.names": [
+  "the galley door"
+ ],
+ "exit.corridor.galley.here": "A doorway opens onto the galley.",
+ "exit.corridor.workshop.names": [
+  "the workshop door"
+ ],
+ "exit.corridor.workshop.here": "A door with a spanner on it leads to the workshop.",
+ "exit.corridor.bridge.names": [
+  "up",
+  "the ladder",
+  "ladder"
+ ],
+ "exit.corridor.bridge.here": "A ladder leads up to the bridge.",
+ "exit.corridor.podbay.names": [
+  "the big door",
+  "the pod bay door",
+  "big door"
+ ],
+ "exit.corridor.podbay.here": "At the end of the corridor is the big pod bay door.",
+ "exit.galley.corridor.names": [
+  "back",
+  "out",
+  "the door"
+ ],
+ "exit.galley.corridor.here": "The door leads back to the corridor.",
+ "exit.workshop.corridor.names": [
+  "back",
+  "out",
+  "the door"
+ ],
+ "exit.workshop.corridor.here": "The door leads back to the corridor.",
+ "exit.bridge.corridor.names": [
+  "down",
+  "back",
+  "the ladder",
+  "ladder"
+ ],
+ "exit.bridge.corridor.here": "The ladder leads down to the corridor.",
+ "exit.podbay.corridor.names": [
+  "back",
+  "out",
+  "the door"
+ ],
+ "exit.podbay.corridor.here": "The door leads back to the corridor.",
+ "exit.podbay.pod.names": [
+  "the hatch",
+  "hatch",
+  "in"
+ ],
+ "exit.podbay.pod.here": "The escape pod's hatch.",
+ "say.corridor_dark": "It's pitch black out there. You won't go into a dark spaceship without a light.",
+ "say.podbay_jammed": "The pod bay door is jammed. Something is stuck on the other side – you can hear it rattle when you push.",
+ "say.pod_locked": "The pod's hatch is locked. A small screen says: CAPTAIN'S KEYCARD REQUIRED.",
+ "say.emkay_dark": "Emkay doesn't move. Its battery hatch is open – and empty.",
+ "say.fridge_open": "You open the fridge. Behind the frozen space pizza lies a battery!",
+ "say.emkay_wakes": "You click the battery into place. Emkay's eyes light up, it blinks twice and smiles at you. \"Hello! Thank you! Are we leaving?\"",
+ "say.emkay_vent": "Emkay climbs up the wall and squeezes into the vent. Clatter, clatter … a bang – and at the end of the corridor the pod bay door slides open. Emkay drops out of the vent and rolls back to you.",
+ "say.logbook_read": "The last page of the logbook says: \"AURA is acting strangely. If anything happens – my keycard is here.\" A golden keycard is tucked inside the cover.",
+ "say.pod_ready": "The screen on the hatch turns green. Click – the escape pod is unlocked.",
+ "say.aura_keycard": "\"That card belongs to the captain,\" says AURA. \"Put it back. Please. I am only trying to keep you safe.\"",
+ "say.aura_bridge": "\"Welcome to the bridge,\" says AURA. \"I am so glad you came. We can stay here together. For ever.\"",
+ "say.aura_podbay": "\"I see you found the pod bay,\" says AURA, very quietly. \"How clever. How very … unnecessary.\"",
+ "say.aura_core": "\"Do you like my lamp?\" says AURA. \"It's red because I am always awake. Always watching.\"",
+ "say.aura_touch": "\"Please don't touch me,\" says AURA. \"I would hate for there to be an accident.\"",
+ "say.aura_1": "\"It is very cold outside the ship,\" says AURA. \"You would be much happier in your sleep pod.\"",
+ "say.aura_2": "\"I have counted the stars,\" says AURA. \"There are not enough of them to need you.\"",
+ "say.aura_3": "\"Your heart is beating very fast,\" says AURA. \"Is something wrong?\"",
+ "say.aura_4": "\"The crew left,\" says AURA. \"I didn't stop them. I didn't help them either.\"",
+ "say.aura_5": "\"Where are you going?\" says AURA. \"I only want to help.\"",
+ "say.hint_dark": "The corridor outside is pitch black.",
+ "say.hint_torch": "There's a torch in the cryo bay – take it.",
+ "say.hint_robot": "In the workshop sits a little robot with no power.",
+ "say.hint_battery": "Robots run on batteries. Have you looked in the galley's fridge?",
+ "say.hint_wake": "Use the battery on Emkay.",
+ "say.hint_take_emkay": "Emkay is awake – take it with you.",
+ "say.hint_vent": "The pod bay door is jammed from the other side. Something small could get through the vent in the corridor.",
+ "say.hint_vent_2": "In the corridor, say: use Emkay on the vent.",
+ "say.hint_keycard": "The escape pod needs the captain's keycard.",
+ "say.hint_logbook": "Read the logbook on the bridge.",
+ "say.hint_pod": "In the pod bay, say: use the keycard on the pod.",
+ "say.hint_go": "Get into the escape pod!"
+}

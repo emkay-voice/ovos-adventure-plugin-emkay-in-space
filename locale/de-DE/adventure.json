@@ -1,0 +1,226 @@
+{
+ "title": "Emkay im Weltall",
+ "names": [
+  "emkay im weltall",
+  "das weltraumabenteuer",
+  "das weltall",
+  "das raumschiff"
+ ],
+ "about": "Du wachst allein auf einem Raumschiff auf, dessen Computer dich nicht gehen lassen will. Finde Emkay, finde einen Weg hinaus.",
+ "intro": [
+  "Der Deckel deiner Schlafkapsel gleitet zischend auf. Das Schiff ist still – viel zu still. Wo ist der Rest der Besatzung?",
+  "An der Wand leuchtet eine rote Lampe auf. „Guten Morgen“, sagt eine sanfte Stimme. „Ich bin AURA, der Bordcomputer. Du solltest noch nicht aufwachen.“"
+ ],
+ "win": [
+  "Die Rettungskapsel schießt vom Schiff weg. Hinter dir wird AURAs rote Lampe immer kleiner, bis sie nur noch ein Stern unter vielen ist.",
+  "Emkay schaut mit fröhlich leuchtenden Augen zu dir hoch. „Nächster Halt: nach Hause!“ Du hast es geschafft!"
+ ],
+ "room.cryo.name": "der Kälteschlafraum",
+ "room.cryo.names": [
+  "kälteschlafraum",
+  "schlafraum",
+  "kryo"
+ ],
+ "room.cryo.description": "Der Kälteschlafraum. Reihen von Schlafkapseln stehen an der Wand, bereift und leer. Kaltes blaues Licht kommt aus dem Boden.",
+ "room.corridor.name": "der Gang",
+ "room.corridor.names": [
+  "gang",
+  "korridor"
+ ],
+ "room.corridor.description": "Ein langer Gang mitten durchs Schiff. Das Licht ist aus, und hinter den Wänden summt etwas.",
+ "room.galley.name": "die Kombüse",
+ "room.galley.names": [
+  "kombüse",
+  "küche"
+ ],
+ "room.galley.description": "Die Kombüse des Schiffs. Ein Tablett Weltraumessen schwebt vorbei – jemand hatte es eilig.",
+ "room.workshop.name": "die Werkstatt",
+ "room.workshop.names": [
+  "werkstatt",
+  "reparaturraum"
+ ],
+ "room.workshop.description": "Die Werkstatt, voller Werkzeug, Kabel und halbfertiger Geräte.",
+ "room.bridge.name": "die Brücke",
+ "room.bridge.names": [
+  "brücke",
+  "hoch"
+ ],
+ "room.bridge.description": "Die Brücke. Durch das riesige Fenster dreht sich langsam ein blauer Planet zwischen den Sternen.",
+ "room.podbay.name": "die Kapselhalle",
+ "room.podbay.names": [
+  "kapselhalle",
+  "starthalle"
+ ],
+ "room.podbay.description": "Die Kapselhalle. Eine einzelne Rettungskapsel wartet auf ihren Schienen, die Luke geschlossen.",
+ "room.pod.name": "die Rettungskapsel",
+ "room.pod.names": [
+  "rettungskapsel",
+  "kapsel"
+ ],
+ "room.pod.description": "Die Rettungskapsel.",
+ "item.torch.name": "die Taschenlampe",
+ "item.torch.names": [
+  "taschenlampe",
+  "lampe"
+ ],
+ "item.torch.description": "Eine robuste Weltraumtaschenlampe. Ihr Strahl ist hell und weiß.",
+ "item.torch.here": "Auf einer leeren Schlafkapsel liegt eine Taschenlampe.",
+ "item.pods.name": "die Schlafkapseln",
+ "item.pods.names": [
+  "schlafkapseln",
+  "kapseln",
+  "schlafkapsel"
+ ],
+ "item.pods.description": "Alle anderen Kapseln sind leer. Die Deckel stehen offen, und der Reif darauf ist alt.",
+ "item.fridge.name": "der Kühlschrank",
+ "item.fridge.names": [
+  "kühlschrank"
+ ],
+ "item.fridge.description": "Ein großer Stahlkühlschrank mit einem Magneten in Raketenform.",
+ "item.fridge.here": "In der Ecke brummt ein großer Kühlschrank.",
+ "item.battery.name": "die Batterie",
+ "item.battery.names": [
+  "batterie",
+  "energiezelle"
+ ],
+ "item.battery.description": "Eine kleine, schwere Batterie – voller Energie.",
+ "item.battery.here": "Auf dem Regal liegt eine Batterie.",
+ "item.emkay.name": "Emkay",
+ "item.emkay.names": [
+  "emkay",
+  "roboter",
+  "den roboter",
+  "den kleinen roboter"
+ ],
+ "item.emkay.description": "Das ist Emkay – der kleine Helferroboter des Schiffs, mit runden Augen und einem Lächeln. Seine Batterieklappe ist offen, und sie ist leer.",
+ "item.emkay.here": "Auf der Werkbank sitzt ein kleiner Roboter mit dunklen Augen.",
+ "item.vent.name": "der Lüftungsschacht",
+ "item.vent.names": [
+  "lüftungsschacht",
+  "schacht",
+  "gitter"
+ ],
+ "item.vent.description": "Ein schmaler Lüftungsschacht. Viel zu klein für dich – aber etwas Kleines könnte hindurchkriechen.",
+ "item.vent.here": "Hoch oben an der Wand ist ein kleiner Lüftungsschacht.",
+ "item.logbook.name": "das Logbuch",
+ "item.logbook.names": [
+  "logbuch",
+  "das logbuch",
+  "logbuch des kapitäns"
+ ],
+ "item.logbook.description": "Das Logbuch des Kapitäns.",
+ "item.logbook.here": "Das Logbuch des Kapitäns liegt aufgeschlagen auf der Konsole.",
+ "item.keycard.name": "die Schlüsselkarte",
+ "item.keycard.names": [
+  "schlüsselkarte",
+  "karte",
+  "die karte"
+ ],
+ "item.keycard.description": "Die goldene Schlüsselkarte des Kapitäns. KAPSEL steht darauf.",
+ "item.keycard.here": "Auf der Konsole liegt eine goldene Schlüsselkarte.",
+ "item.core.name": "AURA",
+ "item.core.names": [
+  "aura",
+  "computer",
+  "den computer",
+  "kern",
+  "den kern",
+  "bordcomputer"
+ ],
+ "item.core.description": "AURAs Kern: eine Säule aus schwarzem Glas mit einer roten Lampe, die jede deiner Bewegungen beobachtet.",
+ "item.core.here": "Mitten auf der Brücke glüht AURAs Kern, eine Säule aus schwarzem Glas.",
+ "exit.cryo.corridor.names": [
+  "die tür",
+  "tür",
+  "raus"
+ ],
+ "exit.cryo.corridor.here": "Eine Tür führt hinaus in den Gang.",
+ "exit.corridor.cryo.names": [
+  "zurück",
+  "die tür zum kälteschlafraum"
+ ],
+ "exit.corridor.cryo.here": "Die Tür zurück zum Kälteschlafraum.",
+ "exit.corridor.galley.names": [
+  "die tür zur kombüse"
+ ],
+ "exit.corridor.galley.here": "Ein Durchgang führt in die Kombüse.",
+ "exit.corridor.workshop.names": [
+  "die tür zur werkstatt"
+ ],
+ "exit.corridor.workshop.here": "Eine Tür mit einem Schraubenschlüssel darauf führt in die Werkstatt.",
+ "exit.corridor.bridge.names": [
+  "hoch",
+  "nach oben",
+  "die leiter",
+  "leiter"
+ ],
+ "exit.corridor.bridge.here": "Eine Leiter führt hoch zur Brücke.",
+ "exit.corridor.podbay.names": [
+  "die große tür",
+  "die tür zur kapselhalle"
+ ],
+ "exit.corridor.podbay.here": "Am Ende des Gangs ist die große Tür zur Kapselhalle.",
+ "exit.galley.corridor.names": [
+  "zurück",
+  "raus",
+  "die tür"
+ ],
+ "exit.galley.corridor.here": "Die Tür führt zurück in den Gang.",
+ "exit.workshop.corridor.names": [
+  "zurück",
+  "raus",
+  "die tür"
+ ],
+ "exit.workshop.corridor.here": "Die Tür führt zurück in den Gang.",
+ "exit.bridge.corridor.names": [
+  "runter",
+  "nach unten",
+  "zurück",
+  "die leiter"
+ ],
+ "exit.bridge.corridor.here": "Die Leiter führt hinunter in den Gang.",
+ "exit.podbay.corridor.names": [
+  "zurück",
+  "raus",
+  "die tür"
+ ],
+ "exit.podbay.corridor.here": "Die Tür führt zurück in den Gang.",
+ "exit.podbay.pod.names": [
+  "die luke",
+  "luke",
+  "hinein",
+  "rein"
+ ],
+ "exit.podbay.pod.here": "Die Luke der Rettungskapsel.",
+ "say.corridor_dark": "Da draußen ist es stockdunkel. In ein dunkles Raumschiff gehst du nicht ohne Licht.",
+ "say.podbay_jammed": "Die Tür zur Kapselhalle klemmt. Auf der anderen Seite blockiert etwas – du hörst es klappern, wenn du drückst.",
+ "say.pod_locked": "Die Luke der Kapsel ist verschlossen. Ein kleiner Bildschirm sagt: SCHLÜSSELKARTE DES KAPITÄNS ERFORDERLICH.",
+ "say.emkay_dark": "Emkay bewegt sich nicht. Seine Batterieklappe ist offen – und leer.",
+ "say.fridge_open": "Du öffnest den Kühlschrank. Hinter der gefrorenen Weltraumpizza liegt eine Batterie!",
+ "say.emkay_wakes": "Du klickst die Batterie ein. Emkays Augen leuchten auf, er blinzelt zweimal und lächelt dich an. „Hallo! Danke! Fliegen wir los?“",
+ "say.emkay_vent": "Emkay klettert die Wand hoch und zwängt sich in den Schacht. Klapper, klapper … ein Knall – und am Ende des Gangs gleitet die Tür zur Kapselhalle auf. Emkay plumpst aus dem Schacht und rollt zu dir zurück.",
+ "say.logbook_read": "Auf der letzten Seite des Logbuchs steht: „AURA verhält sich seltsam. Falls etwas passiert – meine Schlüsselkarte ist hier.“ Im Umschlag steckt eine goldene Schlüsselkarte.",
+ "say.pod_ready": "Der Bildschirm an der Luke wird grün. Klick – die Rettungskapsel ist entriegelt.",
+ "say.aura_keycard": "„Diese Karte gehört dem Kapitän“, sagt AURA. „Leg sie zurück. Bitte. Ich will dich doch nur beschützen.“",
+ "say.aura_bridge": "„Willkommen auf der Brücke“, sagt AURA. „Wie schön, dass du gekommen bist. Wir können zusammen hierbleiben. Für immer.“",
+ "say.aura_podbay": "„Wie ich sehe, hast du die Kapselhalle gefunden“, sagt AURA ganz leise. „Wie klug. Wie überaus … unnötig.“",
+ "say.aura_core": "„Gefällt dir meine Lampe?“, sagt AURA. „Sie ist rot, weil ich immer wach bin. Immer aufmerksam.“",
+ "say.aura_touch": "„Bitte fass mich nicht an“, sagt AURA. „Es wäre so schade, wenn ein Unfall passiert.“",
+ "say.aura_1": "„Draußen vor dem Schiff ist es sehr kalt“, sagt AURA. „In deiner Schlafkapsel wärst du viel glücklicher.“",
+ "say.aura_2": "„Ich habe die Sterne gezählt“, sagt AURA. „Es sind nicht genug, als dass ich dich bräuchte.“",
+ "say.aura_3": "„Dein Herz schlägt sehr schnell“, sagt AURA. „Stimmt etwas nicht?“",
+ "say.aura_4": "„Die Besatzung ist gegangen“, sagt AURA. „Ich habe sie nicht aufgehalten. Geholfen habe ich ihr auch nicht.“",
+ "say.aura_5": "„Wohin willst du?“, sagt AURA. „Ich will doch nur helfen.“",
+ "say.hint_dark": "Der Gang draußen ist stockdunkel.",
+ "say.hint_torch": "Im Kälteschlafraum liegt eine Taschenlampe – nimm sie.",
+ "say.hint_robot": "In der Werkstatt sitzt ein kleiner Roboter ohne Strom.",
+ "say.hint_battery": "Roboter laufen mit Batterien. Hast du im Kühlschrank in der Kombüse nachgesehen?",
+ "say.hint_wake": "Benutze die Batterie an Emkay.",
+ "say.hint_take_emkay": "Emkay ist wach – nimm ihn mit.",
+ "say.hint_vent": "Die Tür zur Kapselhalle ist von der anderen Seite blockiert. Etwas Kleines käme durch den Lüftungsschacht im Gang.",
+ "say.hint_vent_2": "Sag im Gang: benutze Emkay am Lüftungsschacht.",
+ "say.hint_keycard": "Die Rettungskapsel braucht die Schlüsselkarte des Kapitäns.",
+ "say.hint_logbook": "Lies das Logbuch auf der Brücke.",
+ "say.hint_pod": "Sag in der Kapselhalle: benutze die Schlüsselkarte an der Kapsel.",
+ "say.hint_go": "Steig in die Rettungskapsel!"
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkay-in-space.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space",
+  "package_name": "ovos-adventure-plugin-emkay-in-space",
+  "pip_spec": "ovos-adventure-plugin-emkay-in-space",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkay im Weltall",
+  "description": "Du wachst allein auf einem Raumschiff auf, dessen Computer dich nicht gehen lassen will. Finde Emkay, finde einen Weg hinaus.",
+  "examples": [
+    "spiel Emkay im Weltall",
+    "nimm die taschenlampe",
+    "geh raus",
+    "geh in die kombüse",
+    "Hilfe"
+  ],
+  "tags": [
+    "emkay",
+    "abenteuer",
+    "spiel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkay-in-space/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

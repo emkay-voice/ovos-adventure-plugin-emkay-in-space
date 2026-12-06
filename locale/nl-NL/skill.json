@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkay-in-space.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space",
+  "package_name": "ovos-adventure-plugin-emkay-in-space",
+  "pip_spec": "ovos-adventure-plugin-emkay-in-space",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkay in de ruimte",
+  "description": "Je wordt alleen wakker op een ruimteschip waarvan de computer je niet wil laten gaan. Vind Emkay, vind een uitweg.",
+  "examples": [
+    "speel Emkay in de ruimte",
+    "pak de zaklamp",
+    "ga naar buiten",
+    "ga naar de kombuis",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "avontuur",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkay-in-space/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

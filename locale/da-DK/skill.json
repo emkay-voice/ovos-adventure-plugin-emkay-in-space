@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkay-in-space.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space",
+  "package_name": "ovos-adventure-plugin-emkay-in-space",
+  "pip_spec": "ovos-adventure-plugin-emkay-in-space",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkay i rummet",
+  "description": "Du vågner alene på et rumskib, hvis computer ikke vil lade dig rejse. Find Emkay, find en vej ud.",
+  "examples": [
+    "spil Emkay i rummet",
+    "tag lommelygten",
+    "gå ud",
+    "gå til kabyssen",
+    "hjælp"
+  ],
+  "tags": [
+    "emkay",
+    "eventyr",
+    "spil"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkay-in-space/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

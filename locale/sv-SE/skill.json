@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkay-in-space.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space",
+  "package_name": "ovos-adventure-plugin-emkay-in-space",
+  "pip_spec": "ovos-adventure-plugin-emkay-in-space",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkay i rymden",
+  "description": "Du vaknar ensam på ett rymdskepp vars dator inte vill släppa iväg dig. Hitta Emkay, hitta en väg ut.",
+  "examples": [
+    "spela Emkay i rymden",
+    "ta ficklampan",
+    "gå ut",
+    "gå till byssan",
+    "hjälp"
+  ],
+  "tags": [
+    "emkay",
+    "äventyr",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkay-in-space/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

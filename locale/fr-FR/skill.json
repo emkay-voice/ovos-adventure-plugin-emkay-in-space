@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkay-in-space.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space",
+  "package_name": "ovos-adventure-plugin-emkay-in-space",
+  "pip_spec": "ovos-adventure-plugin-emkay-in-space",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkay dans l'espace",
+  "description": "Tu te réveilles seul sur un vaisseau spatial dont l'ordinateur ne veut pas te laisser partir. Trouve Emkay, trouve une issue.",
+  "examples": [
+    "joue à Emkay dans l'espace",
+    "prends la lampe",
+    "va dehors",
+    "va à la cuisine",
+    "aide"
+  ],
+  "tags": [
+    "emkay",
+    "aventure",
+    "jeu"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkay-in-space/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

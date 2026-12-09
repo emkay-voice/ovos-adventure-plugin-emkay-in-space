@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-adventure-plugin-emkay-in-space"
-version = "0.1.0"
+version = "0.1.1"
 description = "Emkay in space: a voice adventure for ovos-skill-adventure - wake up alone on a spaceship whose computer will not let you leave, and find Emkay. Made for Emkay."
 readme = "README.md"
 license = {text = "Apache-2.0"}

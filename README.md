@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#14213D' width='50' height='50' style='vertical-align:bottom'/> Emkay in space
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkay-in-space/main/icon.png' card_color='#14213D' width='50' height='50' style='vertical-align:bottom'/> Emkay in space
 
 **Wake up alone on a spaceship whose computer will not let you leave – and find Emkay.** A voice
 adventure for [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure). Made for
